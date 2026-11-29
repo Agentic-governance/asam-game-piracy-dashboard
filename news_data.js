@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-11-28 15:22 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-11-29 15:24 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-11-28T15:22:02.560305",
+  fetched_at: "2026-11-29T15:24:18.916225",
   item_count: 30,
   items: [
   {
@@ -11,12 +11,12 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 12,
     "matched_keywords": [
-      "rom",
-      "pirate",
+      "dmca",
       "torrent",
       "copyright",
+      "pirate",
       "piracy",
-      "dmca"
+      "rom"
     ]
   },
   {
@@ -27,10 +27,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 12,
     "matched_keywords": [
-      "pirate",
       "dmca",
       "takedown",
-      "emulator"
+      "emulator",
+      "pirate"
     ]
   },
   {
@@ -41,8 +41,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "crack",
       "piracy",
+      "crack",
       "denuvo"
     ]
   },
@@ -55,8 +55,8 @@ const ARIA_NEWS = {
     "relevance_score": 11,
     "matched_keywords": [
       "crack",
-      "takedown",
-      "denuvo"
+      "denuvo",
+      "takedown"
     ]
   },
   {
@@ -67,9 +67,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "pirate",
       "takedown",
-      "copyright"
+      "copyright",
+      "pirate"
     ]
   },
   {
@@ -80,9 +80,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "copyright",
       "dmca",
-      "takedown"
+      "takedown",
+      "copyright"
     ]
   },
   {
@@ -93,8 +93,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "pirate",
-      "takedown"
+      "takedown",
+      "pirate"
     ]
   },
   {
@@ -105,10 +105,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "torrent",
-      "pirate",
       "piracy",
-      "rom"
+      "rom",
+      "torrent",
+      "pirate"
     ]
   },
   {
@@ -119,9 +119,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "torrent",
+      "piracy",
       "dmca",
-      "piracy"
+      "torrent"
     ]
   },
   {
@@ -133,8 +133,8 @@ const ARIA_NEWS = {
     "relevance_score": 7,
     "matched_keywords": [
       "rom",
-      "pirate",
-      "takedown"
+      "takedown",
+      "pirate"
     ]
   },
   {
@@ -145,8 +145,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "piracy"
+      "piracy",
+      "pirate"
     ]
   },
   {
@@ -157,8 +157,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "copyright",
-      "takedown"
+      "takedown",
+      "copyright"
     ]
   },
   {
@@ -169,8 +169,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "piracy"
+      "piracy",
+      "pirate"
     ]
   },
   {
@@ -192,8 +192,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "copyright"
+      "copyright",
+      "pirate"
     ]
   },
   {
@@ -216,8 +216,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "copyright"
+      "copyright",
+      "pirate"
     ]
   },
   {
