@@ -1,24 +1,8 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-11-29 15:24 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-11-30 18:56 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-11-29T15:24:18.916225",
+  fetched_at: "2026-11-30T18:56:13.392110",
   item_count: 30,
   items: [
-  {
-    "title": "Judge Won&#8217;t Let &#8216;DMCA-Ignored&#8217; Host Use Cox Ruling to Escape $42m Judgment",
-    "link": "https://torrentfreak.com/top-10-most-torrented-pirated-movies/",
-    "description": "Every week we take a close look at the most pirated movies on torrent sites. What are pirates downloading? 'The Odyssey' tops the chart, followed by 'Spider-Man: Brand New Day.' 'Resident Evil' completes the top three.\nFrom: TF, for the latest news on copyright battles, piracy and more.",
-    "date": "Sun, 22 Nov 2026 07:51:36 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 12,
-    "matched_keywords": [
-      "dmca",
-      "torrent",
-      "copyright",
-      "pirate",
-      "piracy",
-      "rom"
-    ]
-  },
   {
     "title": "Pirate Library WeLib Hit With $19.5m Default Judgment and Domain Takedown Order",
     "link": "https://torrentfreak.com/nintendo-targets-picofly-switch-modchip-firmware-in-github-dmca-takedown/",
@@ -41,8 +25,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "piracy",
       "crack",
+      "piracy",
       "denuvo"
     ]
   },
@@ -55,8 +39,23 @@ const ARIA_NEWS = {
     "relevance_score": 11,
     "matched_keywords": [
       "crack",
-      "denuvo",
-      "takedown"
+      "takedown",
+      "denuvo"
+    ]
+  },
+  {
+    "title": "Study: Growing IP Address Sharing Raises Collateral Damage Risks for Pirate Site Blocking",
+    "link": "https://torrentfreak.com/top-10-most-torrented-pirated-movies/",
+    "description": "Every week we take a close look at the most pirated movies on torrent sites. What are pirates downloading? 'The Odyssey' tops the chart, followed by 'Street Fighter.' 'You Can See Everything' completes the top three.\nFrom: TF, for the latest news on copyright battles, piracy and more.",
+    "date": "Sat, 28 Nov 2026 13:42:31 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 9,
+    "matched_keywords": [
+      "rom",
+      "pirate",
+      "torrent",
+      "copyright",
+      "piracy"
     ]
   },
   {
@@ -67,8 +66,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "takedown",
       "copyright",
+      "takedown",
       "pirate"
     ]
   },
@@ -81,8 +80,8 @@ const ARIA_NEWS = {
     "relevance_score": 9,
     "matched_keywords": [
       "dmca",
-      "takedown",
-      "copyright"
+      "copyright",
+      "takedown"
     ]
   },
   {
@@ -105,10 +104,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "piracy",
-      "rom",
       "torrent",
-      "pirate"
+      "pirate",
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -119,9 +118,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "piracy",
       "dmca",
-      "torrent"
+      "torrent",
+      "piracy"
     ]
   },
   {
@@ -132,21 +131,33 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "rom",
       "takedown",
+      "rom",
       "pirate"
     ]
   },
   {
-    "title": "Top 10 Most Pirated Movies of The Week &#8211; 11/23/2026",
-    "link": "https://torrentfreak.com/publisher-wants-nhentais-alleged-owners-in-lawsuit-subpoenas-bank-of-america/",
-    "description": "Nhentai's operator is fighting a subpoena that publisher PCR Distributing sent to Bank of America, requesting financial records for the company and others linked to the popular adult manga site. The publisher also wants to add the site's alleged owners and additional claims to its piracy lawsuit. Nh",
-    "date": "Sun, 22 Nov 2026 23:09:40 +0000",
+    "title": "Top 10 Most Pirated Movies of The Week &#8211; 11/30/2026",
+    "link": "https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/",
+    "description": "Two pirate streaming sites that the MPA flagged to the U.S. Government in October have gone dark. Hydra services 1Shows and StreamEX shut down days after ACE asked a California federal court to issue a DMCA subpoena that would require Cloudflare to identify their operators. The largest target, anime",
+    "date": "Sun, 29 Nov 2026 23:09:40 +0000",
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
+      "dmca",
       "pirate"
+    ]
+  },
+  {
+    "title": "Judge Won&#8217;t Let &#8216;DMCA-Ignored&#8217; Host Use Cox Ruling to Escape $42m Judgment",
+    "link": "https://torrentfreak.com/publisher-wants-nhentais-alleged-owners-in-lawsuit-subpoenas-bank-of-america/",
+    "description": "Nhentai's operator is fighting a subpoena that publisher PCR Distributing sent to Bank of America, requesting financial records for the company and others linked to the popular adult manga site. The publisher also wants to add the site's alleged owners and additional claims to its piracy lawsuit. Nh",
+    "date": "Sun, 22 Nov 2026 07:51:36 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 6,
+    "matched_keywords": [
+      "dmca",
+      "piracy"
     ]
   },
   {
@@ -157,20 +168,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "takedown",
-      "copyright"
-    ]
-  },
-  {
-    "title": "Movistar Blocks Its Own Support Forum Under LaLiga Anti-Piracy Order",
-    "link": "https://torrentfreak.com/pirate-library-welib-hit-with-19-5m-judgment-and-domain-takedown-order/",
-    "description": "A New York federal judge has awarded thirteen major publishers $19.5 million in damages in their lawsuit against pirate library WeLib. The default judgment also orders registries, registrars and hosting providers, including Cloudflare and Njalla, to take the site's domains offline. Whether the publi",
-    "date": "Mon, 09 Nov 2026 09:36:47 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 6,
-    "matched_keywords": [
-      "piracy",
-      "pirate"
+      "copyright",
+      "takedown"
     ]
   },
   {
@@ -181,18 +180,6 @@ const ARIA_NEWS = {
     "source": "GamesIndustry",
     "relevance_score": 5,
     "matched_keywords": [
-      "pirate"
-    ]
-  },
-  {
-    "title": "Study: Growing IP Address Sharing Raises Collateral Damage Risks for Pirate Site Blocking",
-    "link": "https://torrentfreak.com/",
-    "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Sat, 28 Nov 2026 13:42:31 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 4,
-    "matched_keywords": [
-      "copyright",
       "pirate"
     ]
   },
@@ -243,10 +230,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "One week on, here's the impact GTA 6's launch had on the industry so far",
+    "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Fri, 27 Nov 2026 16:38:10 +0000",
+    "date": "Mon, 30 Nov 2026 18:35:30 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -276,17 +263,6 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Gaming sector to benefit from funding package of over £45m as part of Creative Industries Sector Plan",
-    "link": "https://www.gamesindustry.biz/youd-be-nuts-to-take-on-all-of-that-in-the-first-project-and-yet-here-we-are-how-playground-is-finally-making-good-on-an-all-new-fable",
-    "description": "Fable is finally set to be released on February 23, 2027, after being pushed back from its autumn 2026 launch date earlier this year, and having previously slipped from a 2025 release window. The game has been a long time coming: it was announced in 2020, but development reportedly began several yea",
-    "date": "Wed, 25 Nov 2026 14:55:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
     "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
     "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
     "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown s",
@@ -296,6 +272,51 @@ const ARIA_NEWS = {
     "matched_keywords": [
       "takedown"
     ]
+  },
+  {
+    "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
+    "link": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
+    "description": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week. Read more",
+    "date": "Mon, 30 Nov 2026 17:26:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Spec Ops The Line dev Yager files for bankruptcy",
+    "link": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
+    "description": "Grand Theft Auto 6: The Album has debuted at number one on the Billboard 200. No video game soundtrack had previously made it into the US albums chart's top 20, let alone topped it. Read more",
+    "date": "Mon, 30 Nov 2026 16:43:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "UK games media brand GameCentral shuts down after 23 years",
+    "link": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
+    "description": "Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a preliminary notice of insolvency with the German authorities. The studio, which revealed a new brand identity as part of its 25 anniversary celebrations last year, is one of the country's largest game devel",
+    "date": "Mon, 30 Nov 2026 14:49:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
+    "link": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
+    "description": "UK newspaper Metro has closed its gaming section GameCentral, ending a 23-year run for the latter brand. Read more",
+    "date": "Mon, 30 Nov 2026 13:10:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "One week on, here's the impact GTA 6's launch had on the industry so far",
+    "link": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
+    "description": "While CD Projekt Red saw drops in both sales revenue and net profit during its third quarter, the developer recorded a 44% increase in game revenue for The Witcher IP in the run up to the launch of The Witcher 3: Wild Hunt remaster and the announcement of its third expansion, Songs of the Past. Read",
+    "date": "Fri, 27 Nov 2026 16:38:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
   },
   {
     "title": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
@@ -320,33 +341,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
     "description": "While October saw only a few new releases, the launch of Call of Duty: Modern Warfare 4 significantly increased revenue for game launcher Call of Duty HQ, moving it to first place on Newzoo's PC charts and second on console within a week. Read more",
     "date": "Thu, 26 Nov 2026 16:53:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Nearly 500 new members joined Women in Games Ambassador Programme over the past year",
-    "link": "https://www.gamesindustry.biz/staff-at-grand-theft-auto-maker-rockstar-vote-against-union-recognition-deal",
-    "description": "Workers at Grand Theft Auto maker Rockstar Games have voted against a union recognition deal. Read more",
-    "date": "Thu, 26 Nov 2026 14:59:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "GTA 6 launch drives combined 2.3m downloads of franchise's mobile ports, according to AppMagic",
-    "link": "https://www.gamesindustry.biz/nielseniq-gta-6-boosts-uk-games-retail-revenue-by-99-to-142m-during-launch-period",
-    "description": "UK games retail revenue increased 99% week-on-week to &pound;142 million during Grand Theft Auto 6's three-day launch period. Read more",
-    "date": "Thu, 26 Nov 2026 10:07:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Analyst: Don't expect hardware price cuts until at least 2028",
-    "link": "https://www.gamesindustry.biz/gaming-sector-to-benefit-from-funding-package-of-over-45m-as-part-of-creative-industries-sector-plan",
-    "description": "Eight games studios will share over &pound;45 million in a government funding package with other creative sectors as part of a wider &pound;500 million investment by UK Research and Innovation (UKRI) in the Creative Industries Sector Plan. Read more",
-    "date": "Wed, 25 Nov 2026 13:09:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
