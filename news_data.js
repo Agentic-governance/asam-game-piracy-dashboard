@@ -1,22 +1,8 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-11-30 18:56 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-02 01:57 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-11-30T18:56:13.392110",
+  fetched_at: "2026-12-02T01:57:45.148628",
   item_count: 30,
   items: [
-  {
-    "title": "Pirate Library WeLib Hit With $19.5m Default Judgment and Domain Takedown Order",
-    "link": "https://torrentfreak.com/nintendo-targets-picofly-switch-modchip-firmware-in-github-dmca-takedown/",
-    "description": "After taking down Switch emulators and hacking tools on GitHub for years, Nintendo is now going after modchip firmware. The gaming company sent a DMCA notice targeting firmware for modchips such as Picofly, SX Core and HWFLY, after which GitHub disabled 144 repositories. To back its claim, Nintendo ",
-    "date": "Tue, 10 Nov 2026 09:36:20 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 12,
-    "matched_keywords": [
-      "dmca",
-      "takedown",
-      "emulator",
-      "pirate"
-    ]
-  },
   {
     "title": "Denuvo Fails to Unmask Game Cracker &#8216;voices38&#8217;, Eyes Private Tracker and Crypto",
     "link": "https://torrentfreak.com/study-growing-ip-address-sharing-raises-collateral-damage-risks-for-pirate-site-blocking/",
@@ -25,8 +11,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "crack",
       "piracy",
+      "crack",
       "denuvo"
     ]
   },
@@ -38,8 +24,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "crack",
       "takedown",
+      "crack",
       "denuvo"
     ]
   },
@@ -51,11 +37,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "rom",
       "pirate",
-      "torrent",
       "copyright",
-      "piracy"
+      "piracy",
+      "torrent",
+      "rom"
     ]
   },
   {
@@ -66,9 +52,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "copyright",
+      "pirate",
       "takedown",
-      "pirate"
+      "copyright"
     ]
   },
   {
@@ -79,9 +65,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
+      "takedown",
       "dmca",
-      "copyright",
-      "takedown"
+      "copyright"
     ]
   },
   {
@@ -92,8 +78,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "takedown",
-      "pirate"
+      "pirate",
+      "takedown"
     ]
   },
   {
@@ -104,10 +90,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "torrent",
       "pirate",
-      "rom",
-      "piracy"
+      "piracy",
+      "torrent",
+      "rom"
     ]
   },
   {
@@ -118,9 +104,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
+      "piracy",
       "dmca",
-      "torrent",
-      "piracy"
+      "torrent"
     ]
   },
   {
@@ -131,9 +117,21 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
+      "pirate",
       "takedown",
-      "rom",
-      "pirate"
+      "rom"
+    ]
+  },
+  {
+    "title": "1Shows and StreamEX Shut Down as ACE Seeks Their Operators&#8217; Identities",
+    "link": "https://torrentfreak.com/webtoon-wants-cloudflare-to-unmask-piracy-giant-comix-to-and-137-other-domains/",
+    "description": "WEBTOON Entertainment has obtained a DMCA subpoena that requires Cloudflare to identify the operators of 138 alleged pirate domains. The list includes Comix.to, which drew more than 300 million visits in October, according to Similarweb, as well as MangaFire, Mangago, and Asura Scans. WEBTOON also f",
+    "date": "Mon, 30 Nov 2026 08:57:01 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 6,
+    "matched_keywords": [
+      "pirate",
+      "dmca"
     ]
   },
   {
@@ -144,8 +142,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
@@ -156,8 +154,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "piracy"
+      "piracy",
+      "dmca"
     ]
   },
   {
@@ -168,8 +166,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "copyright",
-      "takedown"
+      "takedown",
+      "copyright"
     ]
   },
   {
@@ -184,6 +182,18 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "WEBTOON Wants Cloudflare to Unmask Piracy Giant Comix.to and 137 Other Domains",
+    "link": "https://torrentfreak.com/",
+    "description": "Breaking File-sharing, Copyright and Privacy News",
+    "date": "Tue, 01 Dec 2026 07:59:30 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 4,
+    "matched_keywords": [
+      "piracy",
+      "copyright"
+    ]
+  },
+  {
     "title": "DISH Wants $21m From Pirate IPTV Operators Who Ignored Its Lawsuit",
     "link": "https://torrentfreak.com/pirate-site-movixs-source-code-survives-four-rounds-of-github-takedowns/",
     "description": "Earlier this year, the source code of pirate streaming site Movix was shared openly on GitHub. This was a thorn in the side of the French rightsholder group ALPA, which has had several copies removed since, including another 38 forks last week, citing a Paris court order. Meanwhile, a fresh copy rem",
@@ -191,8 +201,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
-      "pirate"
+      "pirate",
+      "rom"
     ]
   },
   {
@@ -203,8 +213,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "copyright",
-      "pirate"
+      "pirate",
+      "copyright"
     ]
   },
   {
@@ -230,10 +240,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+    "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" –  The industry reacts to Valve cancelling Steam Next Fest",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Mon, 30 Nov 2026 18:35:30 +0000",
+    "date": "Tue, 01 Dec 2026 17:53:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -241,21 +251,32 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Mastered receives funding to support training for games studios in West of England",
+    "title": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
+    "link": "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
+    "description": "Eve Online developer Fenris Creations has announced layoffs to put itself on \"sustainable footing\" amidst continued uncertainty in the games industry. Read more",
+    "date": "Tue, 01 Dec 2026 10:00:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
+    "link": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
+    "description": "French indie developer Runes Studio has received a &euro;2m investment to support it taking an ownership stake of its pipeline of upcoming projects, with a view to shipping one game per year until 2031. The projects include a strategy title under licence from Endless Space developer Amplitude Studio",
+    "date": "Tue, 01 Dec 2026 09:20:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
     "link": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
     "description": "At the Game Republic Awards in Wakefield last night, the indie puzzle adventure Rhell: Warped Worlds and Troubled Times beat off competition from the likes of Grand Theft Auto 6, Lego Batman: Legacy of the Dark Knight, and Wardogs to take home the prize for Best Game Made in The North. Read more",
-    "date": "Fri, 27 Nov 2026 10:59:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
-    "title": "NielsenIQ: GTA 6 boosts UK games retail revenue by 99% to £142m during launch period",
-    "link": "https://www.gamesindustry.biz/nearly-500-new-members-joined-women-in-games-ambassador-programme-over-the-past-year",
-    "description": "Almost 500 people from 71 countries joined the Women in Games Individual Ambassador Programme over the past year, with 14 countries represented for the first time since its founding in 2016. Read more",
-    "date": "Thu, 26 Nov 2026 11:55:50 +0000",
+    "date": "Fri, 27 Nov 2026 09:24:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -274,6 +295,42 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "Niko Partners: Asia and MENA player spending forecast to grow 4.5% to $92.8bn in 2026",
+    "link": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
+    "description": "On Monday, Valve announced that it was cancelling its upcoming Next Fest showcase event on Steam, which was scheduled to take place in February. Read more",
+    "date": "Tue, 01 Dec 2026 15:12:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring",
+    "link": "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026",
+    "description": "The Asia and MENA games markets are forecast to generate $92.8 billion in player spending in 2026, up 4.5% year-on-year, with the player base expected to grow 3.4% to 1.76 billion. Read more",
+    "date": "Tue, 01 Dec 2026 12:25:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
+    "link": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
+    "description": "Valve cancelled February 2027's Steam Next Fest due to a \"substantial increase in games and related content\", which has caused delays in its submission and review process. Read more",
+    "date": "Mon, 30 Nov 2026 20:53:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
+    "link": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
+    "description": "A UK YouTuber says MindsEye developer Build a Rocket Boy (BARB) is suing him for $200 million (&pound;150 million), as the studio's administrators look to litigation to help repay its creditors. Read more",
+    "date": "Mon, 30 Nov 2026 18:35:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
     "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
     "link": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
     "description": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week. Read more",
@@ -287,60 +344,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
     "description": "Grand Theft Auto 6: The Album has debuted at number one on the Billboard 200. No video game soundtrack had previously made it into the US albums chart's top 20, let alone topped it. Read more",
     "date": "Mon, 30 Nov 2026 16:43:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "UK games media brand GameCentral shuts down after 23 years",
-    "link": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy",
-    "description": "Yager Development, the German studio behind acclaimed shooter Spec Ops: The Line, has filed a preliminary notice of insolvency with the German authorities. The studio, which revealed a new brand identity as part of its 25 anniversary celebrations last year, is one of the country's largest game devel",
-    "date": "Mon, 30 Nov 2026 14:49:40 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Rayman Legends Retold will \"set up new foundations for future Rayman projects\"",
-    "link": "https://www.gamesindustry.biz/metros-gamecentral-shuts-down-after-23-years",
-    "description": "UK newspaper Metro has closed its gaming section GameCentral, ending a 23-year run for the latter brand. Read more",
-    "date": "Mon, 30 Nov 2026 13:10:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "One week on, here's the impact GTA 6's launch had on the industry so far",
-    "link": "https://www.gamesindustry.biz/cd-projekt-reds-witcher-ip-experiences-44-revenue-growth-in-q3",
-    "description": "While CD Projekt Red saw drops in both sales revenue and net profit during its third quarter, the developer recorded a 44% increase in game revenue for The Witcher IP in the run up to the launch of The Witcher 3: Wild Hunt remaster and the announcement of its third expansion, Songs of the Past. Read",
-    "date": "Fri, 27 Nov 2026 16:38:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Story of Seasons studio Marvelous offering voluntary resignations to reduce headcount by 65 roles",
-    "link": "https://www.gamesindustry.biz/gta-6s-pirate-pc-ports-new-tools-old-problem-opinion",
-    "description": "I'm sorry in advance. I know we'd all far prefer to be spending our time running around the sun-soaked dystopia of Vice City this week rather than spending it reading yet another column about the game, but we need to talk about GTA 6 again. Specifically, we need to talk about the side story that's s",
-    "date": "Fri, 27 Nov 2026 14:39:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Indie puzzle adventure Rhell beats GTA 6 to win Best Game Made in The North at the Game Republic Awards",
-    "link": "https://www.gamesindustry.biz/story-of-seasons-studio-marvelous-offering-voluntary-resignations-to-reduce-headcount-by-65-roles",
-    "description": "Story of Seasons developer Marvelous is offering voluntary resignations to reduce its workforce by 65 positions. Read more",
-    "date": "Fri, 27 Nov 2026 12:55:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "\"This was unlike anything else we've ever seen before\" - but GTA 6's success is limited by the console install base, and its future rests on PC",
-    "link": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts",
-    "description": "While October saw only a few new releases, the launch of Call of Duty: Modern Warfare 4 significantly increased revenue for game launcher Call of Duty HQ, moving it to first place on Newzoo's PC charts and second on console within a week. Read more",
-    "date": "Thu, 26 Nov 2026 16:53:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
