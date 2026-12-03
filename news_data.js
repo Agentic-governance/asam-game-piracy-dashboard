@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-02 01:57 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-03 06:53 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-02T01:57:45.148628",
+  fetched_at: "2026-12-03T06:53:44.535726",
   item_count: 30,
   items: [
   {
@@ -11,9 +11,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "piracy",
       "crack",
-      "denuvo"
+      "denuvo",
+      "piracy"
     ]
   },
   {
@@ -24,8 +24,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "takedown",
       "crack",
+      "takedown",
       "denuvo"
     ]
   },
@@ -37,11 +37,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "pirate",
-      "copyright",
+      "rom",
       "piracy",
       "torrent",
-      "rom"
+      "pirate",
+      "copyright"
     ]
   },
   {
@@ -52,22 +52,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
+      "copyright",
       "pirate",
-      "takedown",
-      "copyright"
-    ]
-  },
-  {
-    "title": "Nintendo Targets Picofly Switch Modchip Firmware in GitHub DMCA Takedown",
-    "link": "https://torrentfreak.com/copyright-strike-for-hire-lawsuit-targets-service-over-fake-meta-takedowns/",
-    "description": "A rivalry between two Miami sellers of $120 dog breed photo books has been escalated to a Florida federal court. The lawsuit accuses a rival publisher of hiring an account-ban vendor, who allegedly weaponized Meta's copyright system by filing takedown notices in the target's own name. The takedown v",
-    "date": "Wed, 11 Nov 2026 09:08:48 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 9,
-    "matched_keywords": [
-      "takedown",
-      "dmca",
-      "copyright"
+      "takedown"
     ]
   },
   {
@@ -90,10 +77,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "pirate",
-      "piracy",
       "torrent",
-      "rom"
+      "pirate",
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -104,9 +91,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "piracy",
+      "torrent",
       "dmca",
-      "torrent"
+      "piracy"
     ]
   },
   {
@@ -118,8 +105,8 @@ const ARIA_NEWS = {
     "relevance_score": 7,
     "matched_keywords": [
       "pirate",
-      "takedown",
-      "rom"
+      "rom",
+      "takedown"
     ]
   },
   {
@@ -154,8 +141,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "dmca"
+      "dmca",
+      "piracy"
     ]
   },
   {
@@ -166,31 +153,20 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "takedown",
-      "copyright"
-    ]
-  },
-  {
-    "title": "GTA 6's pirate PC ports: new tools, old problem | Opinion",
-    "link": "https://www.gamesindustry.biz/one-week-on-heres-the-impact-gta-6s-launch-had-on-the-industry-so-far",
-    "description": "GTA 6 has been on sale for a week, and remained the dominant game and talking point across the games industry &ndash; supported, admittedly, by a quiet news week in America due to the Thanksgiving holiday. Beyond its record-breaking day-one revenue haul, it's now possible to start judging its impact",
-    "date": "Fri, 27 Nov 2026 14:43:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 5,
-    "matched_keywords": [
-      "pirate"
+      "copyright",
+      "takedown"
     ]
   },
   {
     "title": "WEBTOON Wants Cloudflare to Unmask Piracy Giant Comix.to and 137 Other Domains",
-    "link": "https://torrentfreak.com/",
-    "description": "Breaking File-sharing, Copyright and Privacy News",
+    "link": "https://torrentfreak.com/hianime-operators-jailed-for-up-to-10-years-mostly-for-laundering-ad-revenue/",
+    "description": "A Hanoi court has sentenced the four main operators of anime piracy giant HiAnime to between 7.5 and 10 years in prison. The verdict, handed down after a one-day trial, is much tougher than the suspended sentences two Fmovies operators received last year. Most of the prison time, however, comes from",
     "date": "Tue, 01 Dec 2026 07:59:30 +0000",
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "piracy",
-      "copyright"
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -240,10 +216,32 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "\"They cut off everyone else's legs instead of dealing with the actual problem\" –  The industry reacts to Valve cancelling Steam Next Fest",
+    "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Tue, 01 Dec 2026 17:53:20 +0000",
+    "date": "Wed, 02 Dec 2026 19:00:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Drop Duchy publisher The Arcade Crew folds into parent Dotemu to \"benefit from the large audience Dotemu has grown\"",
+    "link": "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements",
+    "description": "As part of the raft of developer updates that Microsoft announced today, the firm is making changes to how games can issue Achievements and Gamerscore, the game-based unlocks that the firm pioneered with Xbox 360 and has since become an industry staple. Read more",
+    "date": "Wed, 02 Dec 2026 16:00:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest",
+    "link": "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned",
+    "description": "Around 20 laid-off developers from Id Software created the new studio Hidden Horses last month. Now, Hidden Horses CTO Dustin Land, executive producer Andrew Willis, and engineer Johnmichael Quinlan shed some light on their departure from Id Software, and explain to GamesIndustry.biz why it's essent",
+    "date": "Wed, 02 Dec 2026 14:30:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -273,17 +271,6 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Modern Warfare 4 launch boosts Call of Duty HQ to top of Newzoo's PC revenue charts",
-    "link": "https://www.gamesindustry.biz/indie-puzzle-adventure-rhell-beats-gta-6-to-win-best-game-made-in-the-north-at-the-game-republic-awards",
-    "description": "At the Game Republic Awards in Wakefield last night, the indie puzzle adventure Rhell: Warped Worlds and Troubled Times beat off competition from the likes of Grand Theft Auto 6, Lego Batman: Legacy of the Dark Knight, and Wardogs to take home the prize for Best Game Made in The North. Read more",
-    "date": "Fri, 27 Nov 2026 09:24:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
     "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
     "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
     "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown s",
@@ -295,55 +282,64 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Niko Partners: Asia and MENA player spending forecast to grow 4.5% to $92.8bn in 2026",
-    "link": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest",
-    "description": "On Monday, Valve announced that it was cancelling its upcoming Next Fest showcase event on Steam, which was scheduled to take place in February. Read more",
-    "date": "Tue, 01 Dec 2026 15:12:30 +0000",
+    "title": "Microsoft's latest developer update makes changes to Xbox Achievements",
+    "link": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
+    "description": "Microsoft has announced a series of new developer-focused updates for the Xbox platform, including removing the initial approval step for game submissions, converting retail consoles into devkits, a free version of the PlayFab cross-platform and a new Playtest system for securely distributing early-",
+    "date": "Wed, 02 Dec 2026 19:00:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Star Wars Eclipse staff reportedly affected by Quantic Dream restructuring",
-    "link": "https://www.gamesindustry.biz/niko-partners-asia-and-mena-player-spending-forecast-to-grow-45-to-928bn-in-2026",
-    "description": "The Asia and MENA games markets are forecast to generate $92.8 billion in player spending in 2026, up 4.5% year-on-year, with the player base expected to grow 3.4% to 1.76 billion. Read more",
-    "date": "Tue, 01 Dec 2026 12:25:30 +0000",
+    "title": "69% of Steam users purchase games off-platform; nearly half are buying fewer full-price titles",
+    "link": "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown",
+    "description": "French developer and publisher Dotemu is bringing its indie label The Arcade Crew into its main company portfolio, combining new indie releases and the firm's stable of licenced titles under a single brand. All staff of The Arcade Crew will join Dotemu, with no layoffs. Read more",
+    "date": "Wed, 02 Dec 2026 15:30:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Build a Rocket Boy allegedly sues YouTuber for nearly $200 million over MindsEye's failure",
-    "link": "https://www.gamesindustry.biz/valve-cancels-february-2027s-steam-next-fest-to-address-delays-in-review-and-onboarding-processes",
-    "description": "Valve cancelled February 2027's Steam Next Fest due to a \"substantial increase in games and related content\", which has caused delays in its submission and review process. Read more",
-    "date": "Mon, 30 Nov 2026 20:53:30 +0000",
+    "title": "\"The people that work in the industry are far more valuable than a CEO\" – Former Id Software staff explain why their new studio Hidden Horses is employee-owned",
+    "link": "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles",
+    "description": "Over two-thirds of Steam users purchase games outside Valve's storefront to save money, and nearly half are buying fewer full-price games than last year. Read more",
+    "date": "Wed, 02 Dec 2026 15:00:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "GTA 6 accounted for over 40% of all US PS5 and global Xbox Series playtime in its launch week",
-    "link": "https://www.gamesindustry.biz/build-a-rocket-boy-allegedly-sues-youtuber-for-nearly-200-million-over-mindseyes-failure",
-    "description": "A UK YouTuber says MindsEye developer Build a Rocket Boy (BARB) is suing him for $200 million (&pound;150 million), as the studio's administrators look to litigation to help repay its creditors. Read more",
-    "date": "Mon, 30 Nov 2026 18:35:30 +0000",
+    "title": "Publishers should create charity bundles to raise money for laid-off game developers | Opinion",
+    "link": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
+    "description": "Digital distribution platform Itch.io is launching a festival for new games and demos following the  cancellation of February's Steam Next Fest. Read more",
+    "date": "Wed, 02 Dec 2026 14:00:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Grand Theft Auto 6 soundtrack becomes first game album to top the Billboard 200",
-    "link": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week",
-    "description": "Grand Theft Auto 6 accounted for more than 40% of all playtime on PS5 in the US and Xbox Series X/S worldwide during its launch week. Read more",
-    "date": "Mon, 30 Nov 2026 17:26:40 +0000",
+    "title": "Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate",
+    "link": "https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion",
+    "description": "For much of my adult life, I found myself lucky enough to be doing something I genuinely loved doing. I spent over 20 years helping to create one of the largest gaming franchises in the world, Call of Duty. I worked alongside some incredibly talented people, and together, we built worlds that millio",
+    "date": "Wed, 02 Dec 2026 14:00:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Spec Ops The Line dev Yager files for bankruptcy",
-    "link": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200",
-    "description": "Grand Theft Auto 6: The Album has debuted at number one on the Billboard 200. No video game soundtrack had previously made it into the US albums chart's top 20, let alone topped it. Read more",
-    "date": "Mon, 30 Nov 2026 16:43:50 +0000",
+    "title": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
+    "link": "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate",
+    "description": "Dan Houser's Absurd Ventures is developing another open-world AAA game with South Korean developer Smilegate based on its Absurdaverse comedy IP. Read more",
+    "date": "Wed, 02 Dec 2026 11:09:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine",
+    "link": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
+    "description": "Xbox has reportedly found a buyer for Arkane Studios,  after beginning a consultation period in July 2026 as part of broader restructuring. Read more",
+    "date": "Wed, 02 Dec 2026 08:50:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
