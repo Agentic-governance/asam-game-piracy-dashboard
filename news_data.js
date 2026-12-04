@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-03 06:53 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-04 14:38 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-03T06:53:44.535726",
+  fetched_at: "2026-12-04T14:38:33.603943",
   item_count: 30,
   items: [
   {
@@ -12,8 +12,8 @@ const ARIA_NEWS = {
     "relevance_score": 11,
     "matched_keywords": [
       "crack",
-      "denuvo",
-      "piracy"
+      "piracy",
+      "denuvo"
     ]
   },
   {
@@ -25,8 +25,8 @@ const ARIA_NEWS = {
     "relevance_score": 11,
     "matched_keywords": [
       "crack",
-      "takedown",
-      "denuvo"
+      "denuvo",
+      "takedown"
     ]
   },
   {
@@ -37,24 +37,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "rom",
-      "piracy",
-      "torrent",
-      "pirate",
-      "copyright"
-    ]
-  },
-  {
-    "title": "Copyright-Strike-for-Hire: Lawsuit Targets Service Over Fake Meta Takedowns",
-    "link": "https://torrentfreak.com/game-repacker-dodi-retires-ahead-of-wedding-hands-site-to-new-team/",
-    "description": "Popular game repacker DODI is retiring, citing his wedding and a move to France, noting that running a pirate site is not an option there. He says the domains, hosting and accounts were already handed to a new repack team. Meanwhile, the game industry wants the U.S. to list DODI's site as a notoriou",
-    "date": "Thu, 12 Nov 2026 08:56:28 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 9,
-    "matched_keywords": [
       "copyright",
+      "rom",
       "pirate",
-      "takedown"
+      "torrent",
+      "piracy"
     ]
   },
   {
@@ -65,8 +52,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "pirate",
-      "takedown"
+      "takedown",
+      "pirate"
     ]
   },
   {
@@ -77,10 +64,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "torrent",
-      "pirate",
+      "piracy",
       "rom",
-      "piracy"
+      "pirate",
+      "torrent"
     ]
   },
   {
@@ -91,9 +78,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "torrent",
       "dmca",
-      "piracy"
+      "piracy",
+      "torrent"
     ]
   },
   {
@@ -104,9 +91,21 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "pirate",
       "rom",
-      "takedown"
+      "takedown",
+      "pirate"
+    ]
+  },
+  {
+    "title": "Surfshark VPN and Downloader App Hit Back at LaLiga&#8217;s EU Piracy Watch List Push",
+    "link": "https://torrentfreak.com/operation-404-blocks-2715-pirate-sites-and-takes-aim-at-telegram-channels/",
+    "description": "Brazil continued its anti-piracy crackdown with the ninth phase of Operation 404. According to the country's Ministry of Justice, the enforcement campaign blocked 2,715 sites and domains and targeted 4,209 Telegram groups, channels and bots. As in previous phases, none of the blocked sites are named",
+    "date": "Thu, 03 Dec 2026 07:57:40 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 6,
+    "matched_keywords": [
+      "crack",
+      "piracy"
     ]
   },
   {
@@ -117,8 +116,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
@@ -129,8 +128,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
@@ -146,15 +145,15 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Game Repacker DODI Retires Ahead of Wedding, Hands Site to New Team",
-    "link": "https://torrentfreak.com/reddits-copyright-removals-rise-as-repeat-infringer-bans-drop/",
-    "description": "Reddit's latest transparency report shows that it removed nearly 259,000 pieces of content in response to copyright takedown notices during the first half of 2026, 19% more than in the previous six months. At the same time, the number of users and communities banned for repeat infringement dropped s",
-    "date": "Fri, 13 Nov 2026 08:31:08 +0000",
+    "title": "Operation 404 Blocks 2,715 Pirate Sites and Takes Aim at Telegram Channels",
+    "link": "https://torrentfreak.com/",
+    "description": "Breaking File-sharing, Copyright and Privacy News",
+    "date": "Fri, 04 Dec 2026 10:18:36 +0000",
     "source": "TorrentFreak",
-    "relevance_score": 6,
+    "relevance_score": 4,
     "matched_keywords": [
       "copyright",
-      "takedown"
+      "pirate"
     ]
   },
   {
@@ -165,8 +164,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
-      "piracy"
+      "piracy",
+      "rom"
     ]
   },
   {
@@ -177,8 +176,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "rom"
+      "rom",
+      "pirate"
     ]
   },
   {
@@ -189,8 +188,19 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "copyright"
+      "copyright",
+      "pirate"
+    ]
+  },
+  {
+    "title": "HiAnime Operators Jailed for Up to 10 Years, Mostly for Laundering Ad Revenue",
+    "link": "https://torrentfreak.com/surfshark-vpn-and-downloader-app-hit-back-at-laligas-eu-piracy-watch-list-push/",
+    "description": "Surfshark and the Downloader app have filed rebuttals with the European Commission, pushing back against LaLiga's EU piracy watch list recommendations. AFTVnews, the company behind the app, says it still hasn't received the full list of 341 codes LaLiga complained about, while Surfshark stresses tha",
+    "date": "Wed, 02 Dec 2026 10:12:10 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "piracy"
     ]
   },
   {
@@ -216,9 +226,20 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
+    "title": "Activision acquires Methodical Games to lead development on next Halo title",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
+    "date": "Fri, 04 Dec 2026 14:15:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
+    "link": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
+    "description": "Update, December 4, 2026: Twitch has announced the appointment of Stephen Gillett as CEO, who will take over the role from Dan Clancy in early 2027. Read more",
     "date": "Wed, 02 Dec 2026 19:00:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
@@ -249,28 +270,6 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "French indie Runes Studio announces €2m funding round to co-invest in games and \"benefit from their success\"",
-    "link": "https://www.gamesindustry.biz/fenris-creations-reduces-headcount-in-reykjavik-similar-plans-proposed-for-london-studio",
-    "description": "Eve Online developer Fenris Creations has announced layoffs to put itself on \"sustainable footing\" amidst continued uncertainty in the games industry. Read more",
-    "date": "Tue, 01 Dec 2026 10:00:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
-    "title": "Valve cancels February 2027's Steam Next Fest to address delays in review and onboarding processes",
-    "link": "https://www.gamesindustry.biz/french-indie-runes-studio-announces-2m-funding-round-to-co-invest-in-games-and-benefit-from-their-success",
-    "description": "French indie developer Runes Studio has received a &euro;2m investment to support it taking an ownership stake of its pipeline of upcoming projects, with a view to shipping one game per year until 2031. The projects include a strategy title under licence from Endless Space developer Amplitude Studio",
-    "date": "Tue, 01 Dec 2026 09:20:40 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
     "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
     "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
     "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown s",
@@ -282,64 +281,64 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Microsoft's latest developer update makes changes to Xbox Achievements",
-    "link": "https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers",
-    "description": "Microsoft has announced a series of new developer-focused updates for the Xbox platform, including removing the initial approval step for game submissions, converting retail consoles into devkits, a free version of the PlayFab cross-platform and a new Playtest system for securely distributing early-",
-    "date": "Wed, 02 Dec 2026 19:00:00 +0000",
+    "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk",
+    "link": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
+    "description": "Activision has  acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title. Read more",
+    "date": "Fri, 04 Dec 2026 12:15:50 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "69% of Steam users purchase games off-platform; nearly half are buying fewer full-price titles",
-    "link": "https://www.gamesindustry.biz/drop-duchy-publisher-the-arcade-crew-folds-into-parent-dotemu-to-benefit-from-the-large-audience-dotemu-has-grown",
-    "description": "French developer and publisher Dotemu is bringing its indie label The Arcade Crew into its main company portfolio, combining new indie releases and the firm's stable of licenced titles under a single brand. All staff of The Arcade Crew will join Dotemu, with no layoffs. Read more",
-    "date": "Wed, 02 Dec 2026 15:30:40 +0000",
+    "title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
+    "link": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
+    "description": "Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk. Read more",
+    "date": "Fri, 04 Dec 2026 11:14:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "\"The people that work in the industry are far more valuable than a CEO\" – Former Id Software staff explain why their new studio Hidden Horses is employee-owned",
-    "link": "https://www.gamesindustry.biz/69-of-steam-users-purchase-games-off-platform-nearly-half-are-buying-fewer-full-price-titles",
-    "description": "Over two-thirds of Steam users purchase games outside Valve's storefront to save money, and nearly half are buying fewer full-price games than last year. Read more",
-    "date": "Wed, 02 Dec 2026 15:00:00 +0000",
+    "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
+    "link": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
+    "description": "W4 Games, a partner of the open-source Godot game engine, has  donated its commercial console porting technology to the Godot Foundation. Read more",
+    "date": "Fri, 04 Dec 2026 11:10:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Publishers should create charity bundles to raise money for laid-off game developers | Opinion",
-    "link": "https://www.gamesindustry.biz/itchio-launches-debut-festival-for-new-games-and-demos-following-cancellation-of-steam-next-fest",
-    "description": "Digital distribution platform Itch.io is launching a festival for new games and demos following the  cancellation of February's Steam Next Fest. Read more",
-    "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+    "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
+    "link": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
+    "description": "Back in October, I wrote about the \"slop grenade\" problem facing digital storefronts &ndash; the flood of AI-generated games that was overwhelming the input channels of platforms like Steam, which had shown little sign of having a workable plan to actually deal with all of it. The trigger for that c",
+    "date": "Fri, 04 Dec 2026 08:51:30 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Dan Houser's Absurd Ventures developing another AAA game with South Korean developer Smilegate",
-    "link": "https://www.gamesindustry.biz/publishers-should-create-charity-bundles-to-raise-money-for-laid-off-game-developers-opinion",
-    "description": "For much of my adult life, I found myself lucky enough to be doing something I genuinely loved doing. I spent over 20 years helping to create one of the largest gaming franchises in the world, Call of Duty. I worked alongside some incredibly talented people, and together, we built worlds that millio",
-    "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+    "title": "Media publisher Future says its gaming brands are \"in transition\" as it posts £202m loss",
+    "link": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
+    "description": "It can be difficult keeping track of the various comings and goings in the games industry, which is why we compile them in semi-regular round-ups. Read more",
+    "date": "Thu, 03 Dec 2026 16:11:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Xbox reportedly finds buyer for Arkane Studios following consultation period",
-    "link": "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate",
-    "description": "Dan Houser's Absurd Ventures is developing another open-world AAA game with South Korean developer Smilegate based on its Absurdaverse comedy IP. Read more",
-    "date": "Wed, 02 Dec 2026 11:09:40 +0000",
+    "title": "The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward",
+    "link": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
+    "description": "Future PLC, the publisher of PC Gamer, GamesRadar+, Edge and Retro Gamer, has classified those brands as \"in transition\" as it announced a &pound;202.2m loss in its full-year results and the divestment of its B2B business. It highlighted PC Gamer as an exemplar of its updated strategy of focusing on",
+    "date": "Thu, 03 Dec 2026 15:51:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "GameMaker adopts Godot Engine Project's AI contribution guidelines to \"protect the ongoing stability and maintainability\" of its engine",
-    "link": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period",
-    "description": "Xbox has reportedly found a buyer for Arkane Studios,  after beginning a consultation period in July 2026 as part of broader restructuring. Read more",
-    "date": "Wed, 02 Dec 2026 08:50:20 +0000",
+    "title": "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\"",
+    "link": "https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward",
+    "description": "It's dangerous to go alone. As an independent game studio, life is precarious, with the studio's continued existence depending largely on the success of the next game, while access to funding is never guaranteed. Read more",
+    "date": "Thu, 03 Dec 2026 14:58:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
