@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-04 14:38 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-05 15:27 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-04T14:38:33.603943",
+  fetched_at: "2026-12-05T15:27:58.568651",
   item_count: 30,
   items: [
   {
@@ -12,8 +12,8 @@ const ARIA_NEWS = {
     "relevance_score": 11,
     "matched_keywords": [
       "crack",
-      "piracy",
-      "denuvo"
+      "denuvo",
+      "piracy"
     ]
   },
   {
@@ -25,8 +25,8 @@ const ARIA_NEWS = {
     "relevance_score": 11,
     "matched_keywords": [
       "crack",
-      "denuvo",
-      "takedown"
+      "takedown",
+      "denuvo"
     ]
   },
   {
@@ -37,10 +37,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "copyright",
-      "rom",
-      "pirate",
       "torrent",
+      "copyright",
+      "pirate",
+      "rom",
       "piracy"
     ]
   },
@@ -64,10 +64,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
+      "torrent",
       "piracy",
       "rom",
-      "pirate",
-      "torrent"
+      "pirate"
     ]
   },
   {
@@ -78,9 +78,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
+      "torrent",
       "dmca",
-      "piracy",
-      "torrent"
+      "piracy"
     ]
   },
   {
@@ -91,8 +91,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "rom",
       "takedown",
+      "rom",
       "pirate"
     ]
   },
@@ -145,9 +145,21 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Operation 404 Blocks 2,715 Pirate Sites and Takes Aim at Telegram Channels",
+    "title": "Google&#8217;s Frozen DMCA Report Misses 3.4 Billion URLs, Raw Data Shows",
     "link": "https://torrentfreak.com/",
     "description": "Breaking File-sharing, Copyright and Privacy News",
+    "date": "Sat, 05 Dec 2026 14:49:59 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 4,
+    "matched_keywords": [
+      "dmca",
+      "copyright"
+    ]
+  },
+  {
+    "title": "Operation 404 Blocks 2,715 Pirate Sites and Takes Aim at Telegram Channels",
+    "link": "https://torrentfreak.com/googles-frozen-dmca-report-misses-3-4-billion-urls-raw-data-shows/",
+    "description": "Google's copyright transparency report hasn't updated since early May, showing the same 17.9 billion URLs for seven months. The raw data is still being updated in the background, however, and reveals that another 3.4 billion URLs were reported since. The data also shows that most URLs reported by No",
     "date": "Fri, 04 Dec 2026 10:18:36 +0000",
     "source": "TorrentFreak",
     "relevance_score": 4,
@@ -177,18 +189,6 @@ const ARIA_NEWS = {
     "relevance_score": 4,
     "matched_keywords": [
       "rom",
-      "pirate"
-    ]
-  },
-  {
-    "title": "Reddit&#8217;s Copyright Removals Rise as Repeat Infringer Bans Drop",
-    "link": "https://torrentfreak.com/alleged-operator-of-pirate-site-movie2k-could-walk-free-as-bitcoin-billionaire/",
-    "description": "The alleged operator of defunct pirate streaming site Movie2K could walk out of a German court a free man, and still a bitcoin billionaire. The presiding judge in Leipzig has proposed dropping the criminal case if he hands over another 40,000 bitcoin, worth roughly $2.6 billion (€2.4 billion) at tod",
-    "date": "Sun, 15 Nov 2026 12:38:47 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 4,
-    "matched_keywords": [
-      "copyright",
       "pirate"
     ]
   },
@@ -226,10 +226,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Activision acquires Methodical Games to lead development on next Halo title",
+    "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Fri, 04 Dec 2026 14:15:50 +0000",
+    "date": "Fri, 04 Dec 2026 17:05:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -281,6 +281,24 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
+    "link": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
+    "description": "There are very few people who have been in the games industry as long as Bing Gordon, chiefly because he's been here for almost as long as it has existed: he joined Electronic Arts shortly after it was founded in 1982 and left as its chief creative officer in 2008, moving into venture capital and ho",
+    "date": "Fri, 04 Dec 2026 15:12:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Activision acquires Methodical Games to lead development on next Halo title",
+    "link": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
+    "description": "The UK Department for Digital, Culture, Media and Sport (DCMS) has called on the games industry to strengthen safeguards for loot boxes after research found existing protections \"have not been fully effective.\" Read more",
+    "date": "Fri, 04 Dec 2026 14:15:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
     "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk",
     "link": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
     "description": "Activision has  acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title. Read more",
@@ -321,24 +339,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
     "description": "It can be difficult keeping track of the various comings and goings in the games industry, which is why we compile them in semi-regular round-ups. Read more",
     "date": "Thu, 03 Dec 2026 16:11:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "The old ways of doing things in the games industry are dying – studio collectives offer an alternative path forward",
-    "link": "https://www.gamesindustry.biz/media-publisher-future-says-its-gaming-brands-are-in-transition-as-it-posts-202m-loss",
-    "description": "Future PLC, the publisher of PC Gamer, GamesRadar+, Edge and Retro Gamer, has classified those brands as \"in transition\" as it announced a &pound;202.2m loss in its full-year results and the divestment of its B2B business. It highlighted PC Gamer as an exemplar of its updated strategy of focusing on",
-    "date": "Thu, 03 Dec 2026 15:51:40 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Dino Patti: \"Playdead's lawyers were ruthless bulldogs, and I have a notebook full of lies, exaggerations and attempts to confuse the judge\"",
-    "link": "https://www.gamesindustry.biz/the-old-ways-of-doing-things-in-the-games-industry-are-dying-studio-collectives-offer-an-alternative-path-forward",
-    "description": "It's dangerous to go alone. As an independent game studio, life is precarious, with the studio's continued existence depending largely on the success of the next game, while access to funding is never guaranteed. Read more",
-    "date": "Thu, 03 Dec 2026 14:58:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
