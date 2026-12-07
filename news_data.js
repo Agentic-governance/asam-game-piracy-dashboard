@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-06 15:30 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-07 18:59 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-06T15:30:10.234246",
+  fetched_at: "2026-12-07T18:59:39.201087",
   item_count: 30,
   items: [
   {
@@ -30,18 +30,31 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Study: Growing IP Address Sharing Raises Collateral Damage Risks for Pirate Site Blocking",
+    "title": "High-Quality Piracy Can Help Movies at Launch, But Hurts Them Later, Study Finds",
     "link": "https://torrentfreak.com/top-10-most-torrented-pirated-movies/",
-    "description": "Every week we take a close look at the most pirated movies on torrent sites. What are pirates downloading? 'The Odyssey' tops the chart, followed by 'Street Fighter.' 'You Can See Everything' completes the top three.\nFrom: TF, for the latest news on copyright battles, piracy and more.",
-    "date": "Sat, 28 Nov 2026 13:42:31 +0000",
+    "description": "Every week we take a close look at the most pirated movies on torrent sites. What are pirates downloading? 'The Odyssey' tops the chart, followed by 'Street Fighter.' 'Spider-Man: Brand New Day' completes the top three.\nFrom: TF, for the latest news on copyright battles, piracy and more.",
+    "date": "Sun, 06 Dec 2026 20:28:13 +0000",
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "rom",
-      "torrent",
-      "piracy",
+      "copyright",
       "pirate",
-      "copyright"
+      "rom",
+      "piracy",
+      "torrent"
+    ]
+  },
+  {
+    "title": "Google&#8217;s Frozen DMCA Report Misses 3.4 Billion URLs, Raw Data Shows",
+    "link": "https://torrentfreak.com/high-quality-piracy-can-help-movies-at-launch-but-hurts-them-later-study-finds/",
+    "description": "A peer-reviewed academic study finds that high-quality pirated copies are linked to higher box office revenue during a film's opening week. After that, the effect appears to flip, with high-quality piracy hurting revenue. The researchers stress that timing matters in managing online piracy. When res",
+    "date": "Sat, 05 Dec 2026 14:49:59 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 9,
+    "matched_keywords": [
+      "pirate",
+      "dmca",
+      "piracy"
     ]
   },
   {
@@ -52,8 +65,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "takedown",
-      "pirate"
+      "pirate",
+      "takedown"
     ]
   },
   {
@@ -65,9 +78,9 @@ const ARIA_NEWS = {
     "relevance_score": 8,
     "matched_keywords": [
       "torrent",
-      "piracy",
       "pirate",
-      "rom"
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -79,8 +92,8 @@ const ARIA_NEWS = {
     "relevance_score": 7,
     "matched_keywords": [
       "torrent",
-      "piracy",
-      "dmca"
+      "dmca",
+      "piracy"
     ]
   },
   {
@@ -91,9 +104,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "takedown",
+      "rom",
       "pirate",
-      "rom"
+      "takedown"
     ]
   },
   {
@@ -116,20 +129,20 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
-    "title": "Top 10 Most Pirated Movies of The Week &#8211; 11/30/2026",
+    "title": "Study: Growing IP Address Sharing Raises Collateral Damage Risks for Pirate Site Blocking",
     "link": "https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/",
     "description": "Two pirate streaming sites that the MPA flagged to the U.S. Government in October have gone dark. Hydra services 1Shows and StreamEX shut down days after ACE asked a California federal court to issue a DMCA subpoena that would require Cloudflare to identify their operators. The largest target, anime",
-    "date": "Sun, 29 Nov 2026 23:09:40 +0000",
+    "date": "Sat, 28 Nov 2026 13:42:31 +0000",
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
@@ -140,20 +153,20 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "dmca"
+      "dmca",
+      "piracy"
     ]
   },
   {
-    "title": "Google&#8217;s Frozen DMCA Report Misses 3.4 Billion URLs, Raw Data Shows",
+    "title": "Spain&#8217;s Constitutional Court Won&#8217;t Hear Challenge to LaLiga&#8217;s Piracy IP Blocks",
     "link": "https://torrentfreak.com/",
     "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Sat, 05 Dec 2026 14:49:59 +0000",
+    "date": "Mon, 07 Dec 2026 08:04:50 +0000",
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
       "copyright",
-      "dmca"
+      "piracy"
     ]
   },
   {
@@ -176,20 +189,19 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "piracy",
-      "rom"
+      "rom",
+      "piracy"
     ]
   },
   {
-    "title": "DISH Wants $21m From Pirate IPTV Operators Who Ignored Its Lawsuit",
-    "link": "https://torrentfreak.com/pirate-site-movixs-source-code-survives-four-rounds-of-github-takedowns/",
-    "description": "Earlier this year, the source code of pirate streaming site Movix was shared openly on GitHub. This was a thorn in the side of the French rightsholder group ALPA, which has had several copies removed since, including another 38 forks last week, citing a Paris court order. Meanwhile, a fresh copy rem",
-    "date": "Tue, 17 Nov 2026 08:49:26 +0000",
+    "title": "Top 10 Most Pirated Movies of The Week &#8211; 12/07/2026",
+    "link": "https://torrentfreak.com/spains-constitutional-court-wont-hear-challenge-to-laligas-piracy-ip-blocks/",
+    "description": "Opposition to the Spanish matchday IP blocking scheme has hit a wall, as the Constitutional Court declined to hear RootedCON's challenge. The court found that the appeal lacked the special constitutional significance required for admission. Cloudflare's separate appeal was reportedly declined as wel",
+    "date": "Sun, 06 Dec 2026 23:09:40 +0000",
     "source": "TorrentFreak",
-    "relevance_score": 4,
+    "relevance_score": 3,
     "matched_keywords": [
-      "pirate",
-      "rom"
+      "pirate"
     ]
   },
   {
@@ -215,21 +227,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Alleged Operator of Pirate Site Movie2K Could Walk Free as Bitcoin Billionaire",
-    "link": "https://torrentfreak.com/dish-wants-21m-from-pirate-iptv-operators-who-ignored-its-lawsuit/",
-    "description": "DISH asks a New York federal court for a $21.15 million default judgment and a broad injunction against the alleged operators of pirate IPTV service DMTN. The two men, who are believed to reside in North Africa, are aware of the lawsuit but did not appear in U.S. court. Meanwhile, the service's webs",
-    "date": "Mon, 16 Nov 2026 09:03:22 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "pirate"
-    ]
-  },
-  {
-    "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
+    "title": "UK Government launches enquiry into the state of the games industry",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Fri, 04 Dec 2026 17:05:00 +0000",
+    "date": "Mon, 07 Dec 2026 17:52:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -237,32 +238,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Xbox announces raft of dev features including faster approvals, AI-ready workflows and easier distribution to playtesters and reviewers",
-    "link": "https://www.gamesindustry.biz/twitch-ceo-dan-clancy-steps-down-wants-time-to-explore-other-ventures",
-    "description": "Update, December 4, 2026: Twitch has announced the appointment of Stephen Gillett as CEO, who will take over the role from Dan Clancy in early 2027. Read more",
-    "date": "Wed, 02 Dec 2026 19:00:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
-    "title": "Drop Duchy publisher The Arcade Crew folds into parent Dotemu to \"benefit from the large audience Dotemu has grown\"",
-    "link": "https://www.gamesindustry.biz/microsofts-latest-developer-update-makes-changes-to-xbox-achievements",
-    "description": "As part of the raft of developer updates that Microsoft announced today, the firm is making changes to how games can issue Achievements and Gamerscore, the game-based unlocks that the firm pioneered with Xbox 360 and has since become an industry staple. Read more",
-    "date": "Wed, 02 Dec 2026 16:00:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
-    "title": "Itch.io launches debut festival for new games and demos following cancellation of Steam Next Fest",
-    "link": "https://www.gamesindustry.biz/the-people-that-work-in-the-industry-are-far-more-valuable-than-a-ceo-former-id-software-staff-explain-why-their-new-studio-hidden-horses-is-employee-owned",
-    "description": "Around 20 laid-off developers from Id Software created the new studio Hidden Horses last month. Now, Hidden Horses CTO Dustin Land, executive producer Andrew Willis, and engineer Johnmichael Quinlan shed some light on their departure from Id Software, and explain to GamesIndustry.biz why it's essent",
-    "date": "Wed, 02 Dec 2026 14:30:40 +0000",
+    "title": "UK Employment Rights Act 2025: Unfair dismissal reform is almost here – and it will change how games companies hire, manage, and part ways with staff",
+    "link": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
+    "description": "Rockstar has donated a collection of documents, sketches, music, and development-related materials from Grand Theft Auto 6 to the National Library of France. Read more",
+    "date": "Mon, 07 Dec 2026 09:00:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -279,6 +258,42 @@ const ARIA_NEWS = {
     "matched_keywords": [
       "takedown"
     ]
+  },
+  {
+    "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
+    "link": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
+    "description": "The UK Government&rsquo;s Digital, Culture, Media and Sport (DMCS) Select Committee, which monitors the work of the government department of the same name, has launched an enquiry &ldquo;examining the state of the video games industry and how it can be supported to continue its economic, cultural an",
+    "date": "Mon, 07 Dec 2026 17:20:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
+    "link": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
+    "description": "In the first part of our interview with Electronic Arts veterans Bing Gordon and Danny Bilson, they discussed the skills that graduates need to succeed in video games, the benefits of switching to a Hollywood-style production model, and how AI tools will shape how games are made. Read more",
+    "date": "Mon, 07 Dec 2026 15:04:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history",
+    "link": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
+    "description": "More than 200 studios have closed in the past four years, with 89% of those located in North America and Europe. By comparison, only 58 studios shuttered between 2017 and 2021. Read more",
+    "date": "Mon, 07 Dec 2026 12:26:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
+    "link": "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff",
+    "description": "This is the third and final article in our series analysing the impact of the Employment Rights Act 2025 (ERA) on games businesses operating within the UK. Read more",
+    "date": "Fri, 04 Dec 2026 17:05:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
   },
   {
     "title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
@@ -321,24 +336,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
     "description": "W4 Games, a partner of the open-source Godot game engine, has  donated its commercial console porting technology to the Godot Foundation. Read more",
     "date": "Fri, 04 Dec 2026 11:10:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Jobs roundup: December 2026 | Twin Harbour Interactive appoints Philip Brook as CEO",
-    "link": "https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion",
-    "description": "Back in October, I wrote about the \"slop grenade\" problem facing digital storefronts &ndash; the flood of AI-generated games that was overwhelming the input channels of platforms like Steam, which had shown little sign of having a workable plan to actually deal with all of it. The trigger for that c",
-    "date": "Fri, 04 Dec 2026 08:51:30 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Media publisher Future says its gaming brands are \"in transition\" as it posts £202m loss",
-    "link": "https://www.gamesindustry.biz/jobs-roundup-december-2026-twin-harbour-interactive-appoints-philip-brook-as-ceo",
-    "description": "It can be difficult keeping track of the various comings and goings in the games industry, which is why we compile them in semi-regular round-ups. Read more",
-    "date": "Thu, 03 Dec 2026 16:11:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
