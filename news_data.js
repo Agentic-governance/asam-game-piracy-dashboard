@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-07 18:59 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-08 18:01 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-07T18:59:39.201087",
+  fetched_at: "2026-12-08T18:01:28.854194",
   item_count: 30,
   items: [
   {
@@ -11,9 +11,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "denuvo",
+      "crack",
       "piracy",
-      "crack"
+      "denuvo"
     ]
   },
   {
@@ -24,9 +24,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "takedown",
+      "crack",
       "denuvo",
-      "crack"
+      "takedown"
     ]
   },
   {
@@ -37,10 +37,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "copyright",
       "pirate",
       "rom",
       "piracy",
+      "copyright",
       "torrent"
     ]
   },
@@ -52,9 +52,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
+      "piracy",
       "pirate",
-      "dmca",
-      "piracy"
+      "dmca"
     ]
   },
   {
@@ -65,8 +65,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "pirate",
-      "takedown"
+      "takedown",
+      "pirate"
     ]
   },
   {
@@ -77,10 +77,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "torrent",
-      "pirate",
       "rom",
-      "piracy"
+      "piracy",
+      "pirate",
+      "torrent"
     ]
   },
   {
@@ -91,22 +91,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
+      "piracy",
       "torrent",
-      "dmca",
-      "piracy"
-    ]
-  },
-  {
-    "title": "Pirate Site Movix&#8217;s Source Code Survives Four Rounds of GitHub Takedowns",
-    "link": "https://torrentfreak.com/take-two-targets-hundreds-of-gta-v-mobile-ports-on-github-ahead-of-gta-vi-launch/",
-    "description": "Just hours ahead of the Grand Theft Auto VI launch, GitHub published four takedown notices from Take-Two, targeting unofficial GTA V ports for iPhone, Mac and Android. The notices also cover hundreds of forks, and the main repositories are now offline. Notably, only one of the four notices says that",
-    "date": "Wed, 18 Nov 2026 08:04:56 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 7,
-    "matched_keywords": [
-      "rom",
-      "pirate",
-      "takedown"
+      "dmca"
     ]
   },
   {
@@ -117,8 +104,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "crack"
+      "crack",
+      "piracy"
     ]
   },
   {
@@ -129,8 +116,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
@@ -141,8 +128,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
@@ -153,20 +140,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "piracy"
-    ]
-  },
-  {
-    "title": "Spain&#8217;s Constitutional Court Won&#8217;t Hear Challenge to LaLiga&#8217;s Piracy IP Blocks",
-    "link": "https://torrentfreak.com/",
-    "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Mon, 07 Dec 2026 08:04:50 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 4,
-    "matched_keywords": [
-      "copyright",
-      "piracy"
+      "piracy",
+      "dmca"
     ]
   },
   {
@@ -189,7 +164,18 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
+      "piracy",
+      "rom"
+    ]
+  },
+  {
+    "title": "Spain&#8217;s Constitutional Court Won&#8217;t Hear Challenge to LaLiga&#8217;s Piracy IP Blocks",
+    "link": "https://torrentfreak.com/ninth-circuit-temporarily-halts-order-to-unmask-anime-recap-youtubers/",
+    "description": "A federal appeals court has temporarily put on hold an order allowing KADOKAWA to unmask three South Korean anime recap YouTubers. The Ninth Circuit stepped in two days after a California federal judge refused to pause the unmasking pending appeal. Whether the creators' identities will stay under wr",
+    "date": "Mon, 07 Dec 2026 08:04:50 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 3,
+    "matched_keywords": [
       "piracy"
     ]
   },
@@ -227,10 +213,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "UK Government launches enquiry into the state of the games industry",
+    "title": "BAFTA Game Awards longlist includes HORSES, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Mon, 07 Dec 2026 17:52:20 +0000",
+    "date": "Tue, 08 Dec 2026 17:22:10 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -260,9 +246,54 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
+    "link": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
+    "description": "A total of 60 individual games have been nominated across 17 categories spanning performance, artistic achievement and game design, with expected heavy hitters like GTA 6, Resident Evil Requiem and 007: First Light joined by smaller titles like Mouse: PI For Hire, Zero Parades: For Dead Spies and th",
+    "date": "Tue, 08 Dec 2026 15:00:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
+    "link": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
+    "description": "IGN Entertainment, the parent company of GamesIndustry.biz, has announced a new February showcase dedicated to highlighting indie games via a showcase stream paired with coverage on IGN.com, Eurogamer and Rock Paper Shotgun. The news follows Valve's recent cancellation of the February Steam Next Fes",
+    "date": "Tue, 08 Dec 2026 12:55:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
+    "link": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
+    "description": "The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube. Read more",
+    "date": "Tue, 08 Dec 2026 11:26:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
+    "link": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
+    "description": "Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\" Read more",
+    "date": "Tue, 08 Dec 2026 09:09:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "UK Parliament launches inquiry into the state of the games industry",
+    "link": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
+    "description": "Former Blizzard CCO Rob Pardo has announced the closure of his latest venture, Bonfire Studios. Its debut title Arkheron will go offline on December 31, 2026. Read more",
+    "date": "Mon, 07 Dec 2026 17:52:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
     "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
     "link": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
-    "description": "The UK Government&rsquo;s Digital, Culture, Media and Sport (DMCS) Select Committee, which monitors the work of the government department of the same name, has launched an enquiry &ldquo;examining the state of the video games industry and how it can be supported to continue its economic, cultural an",
+    "description": "The UK Parliament&rsquo;s Digital, Culture, Media and Sport (DCMS) Select Committee, which monitors the work of the government department of the same name, has launched an enquiry &ldquo;examining the state of the video games industry and how it can be supported to continue its economic, cultural an",
     "date": "Mon, 07 Dec 2026 17:20:50 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
@@ -300,42 +331,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
     "description": "There are very few people who have been in the games industry as long as Bing Gordon, chiefly because he's been here for almost as long as it has existed: he joined Electronic Arts shortly after it was founded in 1982 and left as its chief creative officer in 2008, moving into venture capital and ho",
     "date": "Fri, 04 Dec 2026 15:12:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Activision acquires Methodical Games to lead development on next Halo title",
-    "link": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards",
-    "description": "The UK Department for Digital, Culture, Media and Sport (DCMS) has called on the games industry to strengthen safeguards for loot boxes after research found existing protections \"have not been fully effective.\" Read more",
-    "date": "Fri, 04 Dec 2026 14:15:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Playtika reduces headcount by 15% for second time this year, around 375 jobs at risk",
-    "link": "https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title",
-    "description": "Activision has  acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the next Halo title. Read more",
-    "date": "Fri, 04 Dec 2026 12:15:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Godot partner firm W4 Games donates commercial console porting technology to Godot Foundation",
-    "link": "https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk",
-    "description": "Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk. Read more",
-    "date": "Fri, 04 Dec 2026 11:14:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Steam's slop problem won't be solved by an algorithm | Opinion",
-    "link": "https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation",
-    "description": "W4 Games, a partner of the open-source Godot game engine, has  donated its commercial console porting technology to the Godot Foundation. Read more",
-    "date": "Fri, 04 Dec 2026 11:10:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
