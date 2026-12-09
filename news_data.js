@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-08 18:01 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-09 20:31 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-08T18:01:28.854194",
+  fetched_at: "2026-12-09T20:31:33.989354",
   item_count: 30,
   items: [
   {
@@ -11,9 +11,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
+      "denuvo",
       "crack",
-      "piracy",
-      "denuvo"
+      "piracy"
     ]
   },
   {
@@ -24,9 +24,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "crack",
       "denuvo",
-      "takedown"
+      "takedown",
+      "crack"
     ]
   },
   {
@@ -37,11 +37,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
+      "copyright",
+      "torrent",
       "pirate",
       "rom",
-      "piracy",
-      "copyright",
-      "torrent"
+      "piracy"
     ]
   },
   {
@@ -52,9 +52,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "piracy",
       "pirate",
-      "dmca"
+      "dmca",
+      "piracy"
     ]
   },
   {
@@ -65,8 +65,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "takedown",
-      "pirate"
+      "pirate",
+      "takedown"
     ]
   },
   {
@@ -77,10 +77,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "rom",
-      "piracy",
       "pirate",
-      "torrent"
+      "torrent",
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -91,9 +91,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 7,
     "matched_keywords": [
-      "piracy",
       "torrent",
-      "dmca"
+      "dmca",
+      "piracy"
     ]
   },
   {
@@ -140,8 +140,20 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "dmca"
+      "dmca",
+      "piracy"
+    ]
+  },
+  {
+    "title": "Ninth Circuit Temporarily Halts Order to Unmask Anime Recap YouTubers",
+    "link": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+    "description": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November. The complaint also cites Reddit pos",
+    "date": "Tue, 08 Dec 2026 09:55:51 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 4,
+    "matched_keywords": [
+      "pirate",
+      "torrent"
     ]
   },
   {
@@ -152,8 +164,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "copyright",
-      "pirate"
+      "pirate",
+      "copyright"
     ]
   },
   {
@@ -164,8 +176,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "piracy",
-      "rom"
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -213,10 +225,21 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "BAFTA Game Awards longlist includes HORSES, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
+    "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Tue, 08 Dec 2026 17:22:10 +0000",
+    "date": "Wed, 09 Dec 2026 14:20:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "From games YouTuber to game dev studio: How Fateless built a community first, then made a game for them",
+    "link": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
+    "description": "Publishers have until December 1, 2027 to order discs for new PlayStation games, as Sony still plans to end physical production by January 2028. Read more",
+    "date": "Wed, 09 Dec 2026 13:47:10 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -246,9 +269,48 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+    "link": "https://torrentfreak.com/",
+    "description": "Breaking File-sharing, Copyright and Privacy News",
+    "date": "Wed, 09 Dec 2026 09:25:33 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 2,
+    "matched_keywords": [
+      "copyright",
+      "torrent"
+    ]
+  },
+  {
+    "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
+    "link": "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them",
+    "description": "The traditional model of the games industry sees a game being built in secret, followed by a big, splashy reveal and the hope that enough players are interested in the game to make it a success. That doesn't always work out: just this week, former Blizzard CCO Rob Pardo announced the closure of Bonf",
+    "date": "Wed, 09 Dec 2026 12:09:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
+    "link": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
+    "description": "Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader Kings 3. Read more",
+    "date": "Wed, 09 Dec 2026 10:57:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
+    "link": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
+    "description": "Compulsion Games' South of Midnight is being adapted for television, with Higher Ground Productions, the media company founded by Barack and Michelle Obama, set to produce the series. Read more",
+    "date": "Tue, 08 Dec 2026 17:22:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
     "title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
     "link": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
-    "description": "A total of 60 individual games have been nominated across 17 categories spanning performance, artistic achievement and game design, with expected heavy hitters like GTA 6, Resident Evil Requiem and 007: First Light joined by smaller titles like Mouse: PI For Hire, Zero Parades: For Dead Spies and th",
+    "description": "BAFTA has revealed the longlist of candidates for the 2027 BAFTA Game Awards, which will be held in April 2027. Read more",
     "date": "Tue, 08 Dec 2026 15:00:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
@@ -277,60 +339,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
     "description": "Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\" Read more",
     "date": "Tue, 08 Dec 2026 09:09:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "UK Parliament launches inquiry into the state of the games industry",
-    "link": "https://www.gamesindustry.biz/former-blizzard-cco-announces-closure-of-bonfire-studios-as-developer-runs-out-of-money",
-    "description": "Former Blizzard CCO Rob Pardo has announced the closure of his latest venture, Bonfire Studios. Its debut title Arkheron will go offline on December 31, 2026. Read more",
-    "date": "Mon, 07 Dec 2026 17:52:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "\"The games that had delays of a year usually got worse\" – industry veterans Bing Gordon and Danny Bilson on GTA 6, Saints Row, and the eternal value of game design",
-    "link": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry",
-    "description": "The UK Parliament&rsquo;s Digital, Culture, Media and Sport (DCMS) Select Committee, which monitors the work of the government department of the same name, has launched an enquiry &ldquo;examining the state of the video games industry and how it can be supported to continue its economic, cultural an",
-    "date": "Mon, 07 Dec 2026 17:20:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "More than 200 game studios have closed in the past four years, with 89% in North America and Europe",
-    "link": "https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design",
-    "description": "In the first part of our interview with Electronic Arts veterans Bing Gordon and Danny Bilson, they discussed the skills that graduates need to succeed in video games, the benefits of switching to a Hollywood-style production model, and how AI tools will shape how games are made. Read more",
-    "date": "Mon, 07 Dec 2026 15:04:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Epic says Drake's Fortnite concert attracted over 19m concurrent users, becoming largest event in game's history",
-    "link": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe",
-    "description": "More than 200 studios have closed in the past four years, with 89% of those located in North America and Europe. By comparison, only 58 studios shuttered between 2017 and 2021. Read more",
-    "date": "Mon, 07 Dec 2026 12:26:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "\"They're making entertainment in a factory, not a studio\" – veteran execs Bing Gordon and Danny Bilson on AI tools, education, and the benefits of the Hollywood model",
-    "link": "https://www.gamesindustry.biz/uk-employment-rights-act-2025-unfair-dismissal-reform-is-almost-here-and-it-will-change-how-games-companies-hire-manage-and-part-ways-with-staff",
-    "description": "This is the third and final article in our series analysing the impact of the Employment Rights Act 2025 (ERA) on games businesses operating within the UK. Read more",
-    "date": "Fri, 04 Dec 2026 17:05:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "45% of UK children spend money on loot boxes according to government research; four-point plan implemented to strengthen safeguards",
-    "link": "https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model",
-    "description": "There are very few people who have been in the games industry as long as Bing Gordon, chiefly because he's been here for almost as long as it has existed: he joined Electronic Arts shortly after it was founded in 1982 and left as its chief creative officer in 2008, moving into venture capital and ho",
-    "date": "Fri, 04 Dec 2026 15:12:20 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
