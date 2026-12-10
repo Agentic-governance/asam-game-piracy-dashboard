@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-09 20:31 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-10 22:20 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-09T20:31:33.989354",
+  fetched_at: "2026-12-10T22:20:27.150842",
   item_count: 30,
   items: [
   {
@@ -11,8 +11,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "denuvo",
       "crack",
+      "denuvo",
       "piracy"
     ]
   },
@@ -24,9 +24,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
+      "crack",
       "denuvo",
-      "takedown",
-      "crack"
+      "takedown"
     ]
   },
   {
@@ -37,10 +37,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "copyright",
       "torrent",
       "pirate",
       "rom",
+      "copyright",
       "piracy"
     ]
   },
@@ -52,8 +52,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "pirate",
       "dmca",
+      "pirate",
       "piracy"
     ]
   },
@@ -77,23 +77,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
+      "torrent",
       "pirate",
-      "torrent",
-      "rom",
-      "piracy"
-    ]
-  },
-  {
-    "title": "&#8216;Absurd&#8217;: Private Torrent Trackers Still Don&#8217;t Know Who Sued Them as Plaintiff Skips Hearing",
-    "link": "https://torrentfreak.com/judge-wont-let-dmca-ignored-host-use-cox-ruling-to-escape-42m-judgment/",
-    "description": "A federal judge in Seattle has refused to throw out DISH's $42 million piracy judgment against a Ukrainian host that once advertised 'DMCA Ignored' services. The hosting company argued that the Supreme Court's Cox ruling put the judgment in a different light, but the court disagreed. Meanwhile, the ",
-    "date": "Fri, 20 Nov 2026 08:23:04 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 7,
-    "matched_keywords": [
-      "torrent",
-      "dmca",
-      "piracy"
+      "piracy",
+      "rom"
     ]
   },
   {
@@ -116,8 +103,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
@@ -128,20 +115,21 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
-    "title": "Judge Won&#8217;t Let &#8216;DMCA-Ignored&#8217; Host Use Cox Ruling to Escape $42m Judgment",
-    "link": "https://torrentfreak.com/publisher-wants-nhentais-alleged-owners-in-lawsuit-subpoenas-bank-of-america/",
-    "description": "Nhentai's operator is fighting a subpoena that publisher PCR Distributing sent to Bank of America, requesting financial records for the company and others linked to the popular adult manga site. The publisher also wants to add the site's alleged owners and additional claims to its piracy lawsuit. Nh",
-    "date": "Sun, 22 Nov 2026 07:51:36 +0000",
+    "title": "Cloudflare Will Pull 1.1.1.1 From Belgium Rather Than Block Pirate Sites",
+    "link": "https://torrentfreak.com/",
+    "description": "Breaking File-sharing, Copyright and Privacy News",
+    "date": "Thu, 10 Dec 2026 13:44:13 +0000",
     "source": "TorrentFreak",
-    "relevance_score": 6,
+    "relevance_score": 5,
     "matched_keywords": [
-      "dmca",
-      "piracy"
+      "pirate",
+      "rom",
+      "copyright"
     ]
   },
   {
@@ -152,8 +140,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "torrent"
+      "torrent",
+      "pirate"
     ]
   },
   {
@@ -176,8 +164,19 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
-      "piracy"
+      "piracy",
+      "rom"
+    ]
+  },
+  {
+    "title": "WEBTOON Asks U.S. Court to Unmask Reddit User Who Leaked Lookism Episodes",
+    "link": "https://torrentfreak.com/cloudflare-will-pull-1-1-1-1-from-belgium-rather-than-block-pirate-sites/",
+    "description": "Cloudflare will stop offering its 1.1.1.1 DNS resolver in Belgium on January 2, where it's legally required to block pirate sites through the service. The decision follows a Brussels court order, obtained by DAZN and The 12th Player, that threatens DNS resolvers with €100,000 penalties per match day",
+    "date": "Thu, 10 Dec 2026 09:38:58 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "pirate"
     ]
   },
   {
@@ -225,10 +224,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
+    "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Wed, 09 Dec 2026 14:20:20 +0000",
+    "date": "Thu, 10 Dec 2026 15:12:10 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -240,17 +239,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
     "description": "Publishers have until December 1, 2027 to order discs for new PlayStation games, as Sony still plans to end physical production by January 2028. Read more",
     "date": "Wed, 09 Dec 2026 13:47:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
-    "title": "UK Employment Rights Act 2025: Unfair dismissal reform is almost here – and it will change how games companies hire, manage, and part ways with staff",
-    "link": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france",
-    "description": "Rockstar has donated a collection of documents, sketches, music, and development-related materials from Grand Theft Auto 6 to the National Library of France. Read more",
-    "date": "Mon, 07 Dec 2026 09:00:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -270,15 +258,60 @@ const ARIA_NEWS = {
   },
   {
     "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
-    "link": "https://torrentfreak.com/",
-    "description": "Breaking File-sharing, Copyright and Privacy News",
+    "link": "https://torrentfreak.com/webtoon-asks-u-s-court-to-unmask-reddit-user-who-leaked-lookism-episodes/",
+    "description": "WEBTOON has asked a U.S. federal court to order Reddit and Meta to help identify a Reddit user who leaked details from unreleased Lookism episodes. The company plans to sue in Korea and links the deleted Reddit account to a Facebook profile in Vietnam. Reddit has until January to respond but, by WEB",
     "date": "Wed, 09 Dec 2026 09:25:33 +0000",
     "source": "TorrentFreak",
     "relevance_score": 2,
     "matched_keywords": [
-      "copyright",
-      "torrent"
+      "torrent",
+      "rom"
     ]
+  },
+  {
+    "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+    "link": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
+    "description": "Over the summer, you might have seen a trailer for an upcoming game called War Fantasy. Read more",
+    "date": "Thu, 10 Dec 2026 15:00:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
+    "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+    "description": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\" Read more",
+    "date": "Thu, 10 Dec 2026 14:03:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
+    "link": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
+    "description": "More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 during Grand Theft Auto 6's 12-day launch period, according to Ampere Analysis data. Read more",
+    "date": "Thu, 10 Dec 2026 12:10:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
+    "link": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
+    "description": "Saudi Arabia's Public Investment Fund (PIF) is reportedly nearing a deal to merge Electronic Arts and Savvy Games Group. Read more",
+    "date": "Thu, 10 Dec 2026 11:03:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
+    "link": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
+    "description": "Tencent has invested an additional &euro;448 million in Ubisoft, of which &euro;350 million is in its subsidiary Vantage Studios. Read more",
+    "date": "Wed, 09 Dec 2026 14:20:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
   },
   {
     "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
@@ -303,42 +336,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
     "description": "Compulsion Games' South of Midnight is being adapted for television, with Higher Ground Productions, the media company founded by Barack and Michelle Obama, set to produce the series. Read more",
     "date": "Tue, 08 Dec 2026 17:22:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "IGN Entertainment launches indie showcase event in February, to run across IGN, Eurogamer and Rock Paper Shotgun",
-    "link": "https://www.gamesindustry.biz/bafta-game-awards-longlist-includes-horses-mixtape-big-walk-and-galactic-racer-alongside-gta-6-and-ocarina-of-time",
-    "description": "BAFTA has revealed the longlist of candidates for the 2027 BAFTA Game Awards, which will be held in April 2027. Read more",
-    "date": "Tue, 08 Dec 2026 15:00:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "UK social media ban excludes gaming, but bars YouTube, Twitch and Discord for under-16s",
-    "link": "https://www.gamesindustry.biz/ign-entertainment-launches-indie-showcase-event-in-february-to-run-across-ign-eurogamer-and-rock-paper-shotgun",
-    "description": "IGN Entertainment, the parent company of GamesIndustry.biz, has announced a new February showcase dedicated to highlighting indie games via a showcase stream paired with coverage on IGN.com, Eurogamer and Rock Paper Shotgun. The news follows Valve's recent cancellation of the February Steam Next Fes",
-    "date": "Tue, 08 Dec 2026 12:55:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Square Enix Collective returns to \"work with content originating beyond Japan\"",
-    "link": "https://www.gamesindustry.biz/uk-social-media-ban-excludes-gaming-but-bars-youtube-twitch-and-discord-for-under-16s",
-    "description": "The UK's social media ban will take effect on May 26, 2027. While gaming is excluded, under-16s will not be able to access Twitch, Discord, or YouTube. Read more",
-    "date": "Tue, 08 Dec 2026 11:26:30 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Former Blizzard CCO announces closure of Bonfire Studios as developer runs out of money",
-    "link": "https://www.gamesindustry.biz/square-enix-collective-returns-to-work-with-content-originating-beyond-japan",
-    "description": "Square Enix has relaunched Square Enix Collective, its publishing and investment label for A to AA games, to \"work with content originating beyond Japan.\" Read more",
-    "date": "Tue, 08 Dec 2026 09:09:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
