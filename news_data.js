@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-10 22:20 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-11 23:12 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-10T22:20:27.150842",
+  fetched_at: "2026-12-11T23:12:33.931374",
   item_count: 30,
   items: [
   {
@@ -24,9 +24,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
+      "takedown",
       "crack",
-      "denuvo",
-      "takedown"
+      "denuvo"
     ]
   },
   {
@@ -37,10 +37,10 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "torrent",
       "pirate",
-      "rom",
       "copyright",
+      "torrent",
+      "rom",
       "piracy"
     ]
   },
@@ -52,8 +52,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "dmca",
       "pirate",
+      "dmca",
       "piracy"
     ]
   },
@@ -65,8 +65,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "pirate",
-      "takedown"
+      "takedown",
+      "pirate"
     ]
   },
   {
@@ -79,8 +79,8 @@ const ARIA_NEWS = {
     "matched_keywords": [
       "torrent",
       "pirate",
-      "piracy",
-      "rom"
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -103,8 +103,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
@@ -115,21 +115,32 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
-    "title": "Cloudflare Will Pull 1.1.1.1 From Belgium Rather Than Block Pirate Sites",
+    "title": "Proton VPN Says It Has Never Blocked a Site on LaLiga&#8217;s Piracy Blocklists",
     "link": "https://torrentfreak.com/",
     "description": "Breaking File-sharing, Copyright and Privacy News",
+    "date": "Fri, 11 Dec 2026 08:17:44 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 4,
+    "matched_keywords": [
+      "copyright",
+      "piracy"
+    ]
+  },
+  {
+    "title": "Cloudflare Will Pull 1.1.1.1 From Belgium Rather Than Block Pirate Sites (Update: OpenDNS Too)",
+    "link": "https://torrentfreak.com/proton-vpn-says-it-has-never-blocked-a-site-on-laligas-piracy-blocklists/",
+    "description": "Proton VPN says it has never blocked any of the sites on the lists LaLiga sends it under a Spanish court order targeting pirate football streams. One of these lists, with 217,080 entries, arrived just 14 minutes before the match started, the VPN provider adds. LaLiga, meanwhile, stresses that the co",
     "date": "Thu, 10 Dec 2026 13:44:13 +0000",
     "source": "TorrentFreak",
-    "relevance_score": 5,
+    "relevance_score": 4,
     "matched_keywords": [
       "pirate",
-      "rom",
-      "copyright"
+      "rom"
     ]
   },
   {
@@ -140,8 +151,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "torrent",
-      "pirate"
+      "pirate",
+      "torrent"
     ]
   },
   {
@@ -164,8 +175,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "piracy",
-      "rom"
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -213,21 +224,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Publisher Wants Nhentai&#8217;s Alleged Owners in Lawsuit, Subpoenas Bank of America",
-    "link": "https://torrentfreak.com/quad9-exits-france-as-expired-piracy-order-lingers-at-google-and-isps/",
-    "description": "As of this morning, DNS resolver Quad9 no longer serves users in France. The exit comes after a Paris court ordered it to block pirate tennis streams, which it refused to do. The blocking order behind that ruling expired when the WTA season ended ten days ago. Most of the blocks have since been lift",
-    "date": "Mon, 23 Nov 2026 08:40:00 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "pirate"
-    ]
-  },
-  {
-    "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
+    "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Thu, 10 Dec 2026 15:12:10 +0000",
+    "date": "Fri, 11 Dec 2026 14:59:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -264,9 +264,63 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 2,
     "matched_keywords": [
-      "torrent",
-      "rom"
+      "rom",
+      "torrent"
     ]
+  },
+  {
+    "title": "The Game Awards showcased an industry taking no risks | Opinion",
+    "link": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
+    "description": "Annual showcase platform Women-Led Games has launched a grant program offering $5,000 to $20,000 for women-led and majority-women studios. Read more",
+    "date": "Fri, 11 Dec 2026 14:44:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
+    "link": "https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion",
+    "description": "The publicity schedule for the AAA end of the games business has, in recent years, settled into a pattern that's focused around two annual pillar events. At one end, in early summer, is the cluster of events that still orbits the empty space once occupied by E3. At the other end, closing out the yea",
+    "date": "Fri, 11 Dec 2026 14:14:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
+    "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+    "description": "Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its editorial staff. Sources indicated the firm said that the sites were no longer sustainable in their current form following a d",
+    "date": "Fri, 11 Dec 2026 13:51:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
+    "link": "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80",
+    "description": "Acorn Computers co-founder Chris Curry has passed away at the age of 80. Read more",
+    "date": "Fri, 11 Dec 2026 10:42:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
+    "link": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
+    "description": "The Entertainment Software Association (ESA) is calling on the US government to extend proposed tax incentives for film and television production to the video game industry. Read more",
+    "date": "Fri, 11 Dec 2026 08:44:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
+    "link": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+    "description": "Grand Theft Auto 6 unsurprisingly swept The Game Awards last night, winning eight of its nine nominations, including Game of the Year and Best Performance for Manni L. Perez as Lucia Caminos. Read more",
+    "date": "Thu, 10 Dec 2026 15:12:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
   },
   {
     "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
@@ -282,60 +336,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
     "description": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\" Read more",
     "date": "Thu, 10 Dec 2026 14:03:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Report: Saudi Arabia's PIF nearing deal to merge EA and Savvy Games",
-    "link": "https://www.gamesindustry.biz/ampere-analysis-over-350000-ps4-owners-upgraded-to-ps5-in-two-weeks-following-gta-6-launch",
-    "description": "More than 350,000 PlayStation 4 owners upgraded to PlayStation 5 during Grand Theft Auto 6's 12-day launch period, according to Ampere Analysis data. Read more",
-    "date": "Thu, 10 Dec 2026 12:10:30 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Tencent invests additional €448m in Ubisoft, of which €350m is in subsidiary Vantage Studios",
-    "link": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group",
-    "description": "Saudi Arabia's Public Investment Fund (PIF) is reportedly nearing a deal to merge Electronic Arts and Savvy Games Group. Read more",
-    "date": "Thu, 10 Dec 2026 11:03:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Sony issues deadline for publishers to order discs for new PlayStation games",
-    "link": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios",
-    "description": "Tencent has invested an additional &euro;448 million in Ubisoft, of which &euro;350 million is in its subsidiary Vantage Studios. Read more",
-    "date": "Wed, 09 Dec 2026 14:20:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Paradox explains how AI is used in development workflows following Crusader Kings 3 DLC backlash",
-    "link": "https://www.gamesindustry.biz/from-games-youtuber-to-game-dev-studio-how-fateless-built-a-community-first-then-made-a-game-for-them",
-    "description": "The traditional model of the games industry sees a game being built in secret, followed by a big, splashy reveal and the hope that enough players are interested in the game to make it a success. That doesn't always work out: just this week, former Blizzard CCO Rob Pardo announced the closure of Bonf",
-    "date": "Wed, 09 Dec 2026 12:09:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "\"The market hasn't disappeared; it's become more selective\" – the signs of hope in games recruitment",
-    "link": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash",
-    "description": "Several leads at Paradox Interactive have outlined how AI is used as a tool during development following backlash over its use in DLC for Crusader Kings 3. Read more",
-    "date": "Wed, 09 Dec 2026 10:57:30 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "BAFTA Game Awards longlist includes Horses, Mixtape, Big Walk and Galactic Racer alongside GTA 6 and Ocarina of Time",
-    "link": "https://www.gamesindustry.biz/south-of-midnight-to-be-adapted-for-tv-by-the-obamas-media-company-higher-ground-productions",
-    "description": "Compulsion Games' South of Midnight is being adapted for television, with Higher Ground Productions, the media company founded by Barack and Michelle Obama, set to produce the series. Read more",
-    "date": "Tue, 08 Dec 2026 17:22:10 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
