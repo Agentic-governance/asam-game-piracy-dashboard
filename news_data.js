@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-12 21:56 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-13 21:15 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-12T21:56:09.946145",
+  fetched_at: "2026-12-13T21:15:21.274141",
   item_count: 30,
   items: [
   {
@@ -11,9 +11,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
+      "piracy",
       "denuvo",
-      "crack",
-      "piracy"
+      "crack"
     ]
   },
   {
@@ -24,9 +24,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
+      "takedown",
       "denuvo",
-      "crack",
-      "takedown"
+      "crack"
     ]
   },
   {
@@ -37,11 +37,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "rom",
-      "pirate",
-      "torrent",
+      "copyright",
       "piracy",
-      "copyright"
+      "torrent",
+      "rom",
+      "pirate"
     ]
   },
   {
@@ -52,9 +52,23 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "dmca",
       "piracy",
-      "pirate"
+      "pirate",
+      "dmca"
+    ]
+  },
+  {
+    "title": "Proton VPN Says It Has Never Blocked a Site on LaLiga&#8217;s Piracy Blocklists",
+    "link": "https://torrentfreak.com/pirate-bay-ip-profiling-study-relies-on-third-party-child-abuse-labels/",
+    "description": "Researchers at Tilburg University examined 60,369 IP addresses from popular Pirate Bay torrents to test whether public torrent data can help profile high-risk users. To flag IPs linked to child exploitation material, the study relied on labels from a third-party torrent lookup site. While the resear",
+    "date": "Fri, 11 Dec 2026 08:17:44 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 8,
+    "matched_keywords": [
+      "piracy",
+      "rom",
+      "pirate",
+      "torrent"
     ]
   },
   {
@@ -65,22 +79,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "takedown",
-      "pirate"
-    ]
-  },
-  {
-    "title": "Quad9 Exits France as Expired Piracy Order Lingers at Google and ISPs",
-    "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-    "description": "Several book authors have filed an amended complaint accusing NVIDIA of seeding pirated books via BitTorrent, after downloading them from shadow libraries including Anna's Archive and LibGen. The chip giant allegedly also shared pirated books with business partners, including Adobe. According to the",
-    "date": "Tue, 24 Nov 2026 08:10:52 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 8,
-    "matched_keywords": [
-      "torrent",
-      "piracy",
       "pirate",
-      "rom"
+      "takedown"
     ]
   },
   {
@@ -91,8 +91,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "crack",
-      "piracy"
+      "piracy",
+      "crack"
     ]
   },
   {
@@ -103,8 +103,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
@@ -115,19 +115,19 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
-    "title": "Proton VPN Says It Has Never Blocked a Site on LaLiga&#8217;s Piracy Blocklists",
+    "title": "Pirate Bay IP Profiling Study Relies on Third-Party Child Abuse Labels",
     "link": "https://torrentfreak.com/",
     "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Fri, 11 Dec 2026 08:17:44 +0000",
+    "date": "Sun, 13 Dec 2026 16:45:17 +0000",
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "piracy",
+      "pirate",
       "copyright"
     ]
   },
@@ -139,8 +139,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
-      "pirate"
+      "pirate",
+      "rom"
     ]
   },
   {
@@ -151,8 +151,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "torrent",
-      "pirate"
+      "pirate",
+      "torrent"
     ]
   },
   {
@@ -175,8 +175,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
-      "piracy"
+      "piracy",
+      "rom"
     ]
   },
   {
