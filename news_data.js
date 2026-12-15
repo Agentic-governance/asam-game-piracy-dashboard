@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-13 21:15 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-15 01:18 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-13T21:15:21.274141",
+  fetched_at: "2026-12-15T01:18:29.847995",
   item_count: 30,
   items: [
   {
@@ -11,8 +11,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
-      "piracy",
       "denuvo",
+      "piracy",
       "crack"
     ]
   },
@@ -30,18 +30,18 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "High-Quality Piracy Can Help Movies at Launch, But Hurts Them Later, Study Finds",
+    "title": "Pirate Bay IP Profiling Study Relies on Third-Party Child Abuse Labels",
     "link": "https://torrentfreak.com/top-10-most-torrented-pirated-movies/",
-    "description": "Every week we take a close look at the most pirated movies on torrent sites. What are pirates downloading? 'The Odyssey' tops the chart, followed by 'Street Fighter.' 'Spider-Man: Brand New Day' completes the top three.\nFrom: TF, for the latest news on copyright battles, piracy and more.",
-    "date": "Sun, 06 Dec 2026 20:28:13 +0000",
+    "description": "Every week we take a close look at the most pirated movies on torrent sites. What are pirates downloading? 'The Odyssey' tops the chart, followed by 'Clayface.' 'Spider-Man: Brand New Day' completes the top three.\nFrom: TF, for the latest news on copyright battles, piracy and more.",
+    "date": "Sun, 13 Dec 2026 16:45:17 +0000",
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
       "copyright",
-      "piracy",
       "torrent",
-      "rom",
-      "pirate"
+      "piracy",
+      "pirate",
+      "rom"
     ]
   },
   {
@@ -52,9 +52,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
+      "dmca",
       "piracy",
-      "pirate",
-      "dmca"
+      "pirate"
     ]
   },
   {
@@ -65,22 +65,22 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
-      "piracy",
       "rom",
-      "pirate",
-      "torrent"
+      "torrent",
+      "piracy",
+      "pirate"
     ]
   },
   {
-    "title": "NVIDIA Seeded Pirated Books and Shared Them With Adobe, Authors Allege",
-    "link": "https://torrentfreak.com/takedown-notice-hits-102000-wand-enhancer-repositories-on-github/",
-    "description": "A takedown notice that targeted four files of Wand-Enhancer, a popular patcher that unlocks Pro features in the game trainer app Wand, affected more than 100,000 GitHub repositories. GitHub processed the notice, sent by Web Sheriff, against the project's entire fork network. The original repo is sti",
-    "date": "Wed, 25 Nov 2026 08:57:04 +0000",
+    "title": "Top 10 Most Pirated Movies of The Week &#8211; 12/14/2026",
+    "link": "https://torrentfreak.com/bato-to-domains-now-redirect-pirates-to-legal-manga-courtesy-of-coda/",
+    "description": "Japanese anti-piracy group CODA has taken over 22 domain names that were previously used by manga piracy giant Bato.to. The domains were transferred after direct negotiations between the operator and CODA's Beijing office, and at least nine former Bato.to domains now send visitors to a CODA page tha",
+    "date": "Sun, 13 Dec 2026 23:09:40 +0000",
     "source": "TorrentFreak",
-    "relevance_score": 8,
+    "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "takedown"
+      "piracy",
+      "pirate"
     ]
   },
   {
@@ -103,8 +103,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
@@ -115,15 +115,27 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "pirate",
-      "dmca"
+      "dmca",
+      "pirate"
     ]
   },
   {
-    "title": "Pirate Bay IP Profiling Study Relies on Third-Party Child Abuse Labels",
+    "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+    "link": "https://www.gamesindustry.biz/feed",
+    "description": "This is a feed of the latest articles from GamesIndustry.biz.",
+    "date": "Mon, 14 Dec 2026 18:13:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 6,
+    "matched_keywords": [
+      "rom",
+      "crack"
+    ]
+  },
+  {
+    "title": "Bato.to Domains Now Redirect Pirates to Legal Manga, Courtesy of CODA",
     "link": "https://torrentfreak.com/",
     "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Sun, 13 Dec 2026 16:45:17 +0000",
+    "date": "Mon, 14 Dec 2026 09:15:24 +0000",
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
@@ -139,8 +151,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "rom"
+      "rom",
+      "pirate"
     ]
   },
   {
@@ -151,8 +163,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "torrent"
+      "torrent",
+      "pirate"
     ]
   },
   {
@@ -175,8 +187,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "piracy",
-      "rom"
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -202,14 +214,14 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Top 10 Most Pirated Movies of The Week &#8211; 12/07/2026",
+    "title": "High-Quality Piracy Can Help Movies at Launch, But Hurts Them Later, Study Finds",
     "link": "https://torrentfreak.com/spains-constitutional-court-wont-hear-challenge-to-laligas-piracy-ip-blocks/",
     "description": "Opposition to the Spanish matchday IP blocking scheme has hit a wall, as the Constitutional Court declined to hear RootedCON's challenge. The court found that the appeal lacked the special constitutional significance required for admission. Cloudflare's separate appeal was reportedly declined as wel",
-    "date": "Sun, 06 Dec 2026 23:09:40 +0000",
+    "date": "Sun, 06 Dec 2026 20:28:13 +0000",
     "source": "TorrentFreak",
     "relevance_score": 3,
     "matched_keywords": [
-      "pirate"
+      "piracy"
     ]
   },
   {
@@ -224,10 +236,10 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
-    "link": "https://www.gamesindustry.biz/feed",
-    "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Fri, 11 Dec 2026 14:59:40 +0000",
+    "title": "What lessons should the games industry take from GTA 6? | Year in Review",
+    "link": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
+    "description": "Coin Master developer Moon Active is reportedly laying off around 200 employees, roughly 10% of its workforce. Read more",
+    "date": "Mon, 14 Dec 2026 15:27:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -235,10 +247,21 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "From games YouTuber to game dev studio: How Fateless built a community first, then made a game for them",
-    "link": "https://www.gamesindustry.biz/sony-issues-deadline-for-publishers-to-order-discs-for-new-playstation-games",
-    "description": "Publishers have until December 1, 2027 to order discs for new PlayStation games, as Sony still plans to end physical production by January 2028. Read more",
-    "date": "Wed, 09 Dec 2026 13:47:10 +0000",
+    "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
+    "link": "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review",
+    "description": "Grand Theft Auto 6 had a seismic impact on the games industry this year, easily becoming the biggest entertainment launch of all time and receiving adulatory praise from reviewers. The GTA 6 marketing campaign was inescapable, and the game created a release-schedule black hole as competitors scurrie",
+    "date": "Mon, 14 Dec 2026 14:59:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
+    "link": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
+    "description": "AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has debuted its first trailer, and announced an unspecified level of investment from \"game and tech partners.\" Read more",
+    "date": "Mon, 14 Dec 2026 11:38:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -264,9 +287,36 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 2,
     "matched_keywords": [
-      "torrent",
-      "rom"
+      "rom",
+      "torrent"
     ]
+  },
+  {
+    "title": "New games showcase Discovery Games Week to take place in February 2027",
+    "link": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
+    "description": "Nintendo has introduced new content guidelines for the Nintendo eShop targeting low-quality, misleading, and copycat games. Read more",
+    "date": "Mon, 14 Dec 2026 17:00:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year",
+    "link": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
+    "description": "A new event has been announced to fill the gap left by the cancellation of February 2027's Steam Next Fest. Discovery Days Games Week is a team-up between Looking For Game's Lucy James, discovery platform players.gg and the existing MIX (Media Indie Exchange) event, to showcase upcoming titles in th",
+    "date": "Mon, 14 Dec 2026 16:26:50 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
+    "link": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+    "description": "Fenris Creations has reported a data breach affecting EVE Online and EVE Vanguard players, exposing email addresses, usernames, and character names. Read more",
+    "date": "Fri, 11 Dec 2026 14:59:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
   },
   {
     "title": "The Game Awards showcased an industry taking no risks | Opinion",
@@ -291,51 +341,6 @@ const ARIA_NEWS = {
     "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
     "description": "Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its editorial staff. Sources indicated the firm said that the sites were no longer sustainable in their current form following a d",
     "date": "Fri, 11 Dec 2026 13:51:40 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
-    "link": "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80",
-    "description": "Acorn Computers co-founder Chris Curry has passed away at the age of 80. Read more",
-    "date": "Fri, 11 Dec 2026 10:42:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
-    "link": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
-    "description": "The Entertainment Software Association (ESA) is calling on the US government to extend proposed tax incentives for film and television production to the video game industry. Read more",
-    "date": "Fri, 11 Dec 2026 08:44:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "\"We can't pretend that games are just toys any more\" – War Fantasy explores the diminishing line between military shooters and real-life war",
-    "link": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
-    "description": "Grand Theft Auto 6 unsurprisingly swept The Game Awards last night, winning eight of its nine nominations, including Game of the Year and Best Performance for Manni L. Perez as Lucia Caminos. Read more",
-    "date": "Thu, 10 Dec 2026 15:12:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
-    "link": "https://www.gamesindustry.biz/we-cant-pretend-that-games-are-just-toys-any-more-war-fantasy-explores-the-diminishing-line-between-military-shooters-and-real-life-war",
-    "description": "Over the summer, you might have seen a trailer for an upcoming game called War Fantasy. Read more",
-    "date": "Thu, 10 Dec 2026 15:00:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Ampere Analysis: Over 350,000 PS4 owners upgraded to PS5 in two weeks following GTA 6 launch",
-    "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
-    "description": "PlayStation's CTO Luis Villegas has said it is utilising AI tools in development to improve efficiency, \"not as a tool to replace people.\" Read more",
-    "date": "Thu, 10 Dec 2026 14:03:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
