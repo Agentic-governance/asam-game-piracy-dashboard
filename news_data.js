@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-15 01:18 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-16 02:09 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-15T01:18:29.847995",
+  fetched_at: "2026-12-16T02:09:35.205973",
   item_count: 30,
   items: [
   {
@@ -11,22 +11,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 11,
     "matched_keywords": [
+      "crack",
       "denuvo",
-      "piracy",
-      "crack"
-    ]
-  },
-  {
-    "title": "Takedown Notice Hits 102,000 Wand-Enhancer Repositories on GitHub",
-    "link": "https://torrentfreak.com/denuvo-fails-to-unmask-game-cracker-voices38-eyes-private-tracker-and-crypto/",
-    "description": "Denuvo's legal effort to reveal the identity of anonymous game cracker 'voices38' by subpoenaing Discord, Reddit and Valve has failed. According to Denuvo, one of the Steam accounts it links to the cracker was deleted on the same day the court approved the subpoenas. Denuvo now asks the court for 90",
-    "date": "Thu, 26 Nov 2026 07:51:58 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 11,
-    "matched_keywords": [
-      "takedown",
-      "denuvo",
-      "crack"
+      "piracy"
     ]
   },
   {
@@ -37,11 +24,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
+      "piracy",
+      "rom",
       "copyright",
       "torrent",
-      "piracy",
-      "pirate",
-      "rom"
+      "pirate"
     ]
   },
   {
@@ -58,7 +45,7 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Proton VPN Says It Has Never Blocked a Site on LaLiga&#8217;s Piracy Blocklists",
+    "title": "Proton VPN Says It Has Never Blocked a Site on LaLiga&#8217;s Piracy Blocklists (Update)",
     "link": "https://torrentfreak.com/pirate-bay-ip-profiling-study-relies-on-third-party-child-abuse-labels/",
     "description": "Researchers at Tilburg University examined 60,369 IP addresses from popular Pirate Bay torrents to test whether public torrent data can help profile high-risk users. To flag IPs linked to child exploitation material, the study relied on labels from a third-party torrent lookup site. While the resear",
     "date": "Fri, 11 Dec 2026 08:17:44 +0000",
@@ -67,6 +54,18 @@ const ARIA_NEWS = {
     "matched_keywords": [
       "rom",
       "torrent",
+      "piracy",
+      "pirate"
+    ]
+  },
+  {
+    "title": "Bato.to Domains Now Redirect Pirates to Legal Manga, Courtesy of CODA",
+    "link": "https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/",
+    "description": "Belgium's anti-piracy department has issued six new decisions, based on court orders, that require online services to hand over information on pirate site operators. After targeting domain registrars in August, the requests now reach a hosting company, an email provider and other services. The order",
+    "date": "Mon, 14 Dec 2026 09:15:24 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 6,
+    "matched_keywords": [
       "piracy",
       "pirate"
     ]
@@ -91,8 +90,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "crack"
+      "crack",
+      "piracy"
     ]
   },
   {
@@ -121,8 +120,8 @@ const ARIA_NEWS = {
   },
   {
     "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
-    "link": "https://www.gamesindustry.biz/feed",
-    "description": "This is a feed of the latest articles from GamesIndustry.biz.",
+    "link": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
+    "description": "Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users. Read more",
     "date": "Mon, 14 Dec 2026 18:13:10 +0000",
     "source": "GamesIndustry",
     "relevance_score": 6,
@@ -132,14 +131,14 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Bato.to Domains Now Redirect Pirates to Legal Manga, Courtesy of CODA",
+    "title": "Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records",
     "link": "https://torrentfreak.com/",
     "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Mon, 14 Dec 2026 09:15:24 +0000",
+    "date": "Tue, 15 Dec 2026 08:39:34 +0000",
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
+      "piracy",
       "copyright"
     ]
   },
@@ -175,8 +174,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "pirate",
-      "copyright"
+      "copyright",
+      "pirate"
     ]
   },
   {
@@ -236,6 +235,28 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
+    "link": "https://www.gamesindustry.biz/feed",
+    "description": "This is a feed of the latest articles from GamesIndustry.biz.",
+    "date": "Tue, 15 Dec 2026 17:00:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Games are worth fighting for. Let's figure out the path forward | Year in Review",
+    "link": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
+    "description": "Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam. Read more",
+    "date": "Tue, 15 Dec 2026 12:02:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
     "title": "What lessons should the games industry take from GTA 6? | Year in Review",
     "link": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
     "description": "Coin Master developer Moon Active is reportedly laying off around 200 employees, roughly 10% of its workforce. Read more",
@@ -292,55 +313,37 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
+    "link": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
+    "description": "Ubisoft has announced the appointment of Roger Collum as General Manager of Creative House 4, the business unit it created earlier this year to oversee Anno, Beyond Good & Evil, Might & Magic and Rayman. Read more",
+    "date": "Tue, 15 Dec 2026 14:07:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
+    "link": "https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review",
+    "description": "For more than four years, Always Supporting the Games Community (ASGC), which I founded and lead alongside thousands of volunteers, has assisted 5,500 people in finding employment through its suite of 60+ always-free resources. Read more",
+    "date": "Tue, 15 Dec 2026 10:52:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Roblox implements pre-roll ads in free-to-play games for small number of mobile users",
+    "link": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
+    "description": "Power Rangers: Battle for the Grid and ChronoBlade developer nWay is closing after 15 years. Read more",
+    "date": "Tue, 15 Dec 2026 08:46:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
     "title": "New games showcase Discovery Games Week to take place in February 2027",
     "link": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
     "description": "Nintendo has introduced new content guidelines for the Nintendo eShop targeting low-quality, misleading, and copycat games. Read more",
     "date": "Mon, 14 Dec 2026 17:00:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Coin Master developer Moon Active reportedly cutting 200 jobs despite record revenue year",
-    "link": "https://www.gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027",
-    "description": "A new event has been announced to fill the gap left by the cancellation of February 2027's Steam Next Fest. Discovery Days Games Week is a team-up between Looking For Game's Lucy James, discovery platform players.gg and the existing MIX (Media Indie Exchange) event, to showcase upcoming titles in th",
-    "date": "Mon, 14 Dec 2026 16:26:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Women-Led Games platform launches grant program for women-led and majority-women studios",
-    "link": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
-    "description": "Fenris Creations has reported a data breach affecting EVE Online and EVE Vanguard players, exposing email addresses, usernames, and character names. Read more",
-    "date": "Fri, 11 Dec 2026 14:59:40 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "The Game Awards showcased an industry taking no risks | Opinion",
-    "link": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
-    "description": "Annual showcase platform Women-Led Games has launched a grant program offering $5,000 to $20,000 for women-led and majority-women studios. Read more",
-    "date": "Fri, 11 Dec 2026 14:44:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
-    "link": "https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion",
-    "description": "The publicity schedule for the AAA end of the games business has, in recent years, settled into a pattern that's focused around two annual pillar events. At one end, in early summer, is the cluster of events that still orbits the empty space once occupied by E3. At the other end, closing out the yea",
-    "date": "Fri, 11 Dec 2026 14:14:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
-    "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
-    "description": "Network N, the media publisher which operates consumer editorial brands PCGamesN and Pocket Tactics, is in the process of making widespread layoffs including the bulk of its editorial staff. Sources indicated the firm said that the sites were no longer sustainable in their current form following a d",
-    "date": "Fri, 11 Dec 2026 13:51:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
