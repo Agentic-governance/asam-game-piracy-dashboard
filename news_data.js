@@ -1,21 +1,8 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-16 02:09 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-16 16:59 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-16T02:09:35.205973",
+  fetched_at: "2026-12-16T16:59:25.820052",
   item_count: 30,
   items: [
-  {
-    "title": "Denuvo Fails to Unmask Game Cracker &#8216;voices38&#8217;, Eyes Private Tracker and Crypto",
-    "link": "https://torrentfreak.com/study-growing-ip-address-sharing-raises-collateral-damage-risks-for-pirate-site-blocking/",
-    "description": "Rightsholders frequently request domain and IP address blockades to curb piracy, but academic research warns that the latter can cause significant collateral damage through overblocking. With U.S. lawmakers weighing new site-blocking bills, Stanford and Cloudflare researchers present data showing th",
-    "date": "Fri, 27 Nov 2026 08:03:29 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 11,
-    "matched_keywords": [
-      "crack",
-      "denuvo",
-      "piracy"
-    ]
-  },
   {
     "title": "Pirate Bay IP Profiling Study Relies on Third-Party Child Abuse Labels",
     "link": "https://torrentfreak.com/top-10-most-torrented-pirated-movies/",
@@ -24,11 +11,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "piracy",
       "rom",
-      "copyright",
       "torrent",
-      "pirate"
+      "pirate",
+      "piracy",
+      "copyright"
     ]
   },
   {
@@ -39,9 +26,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
+      "pirate",
       "dmca",
-      "piracy",
-      "pirate"
+      "piracy"
     ]
   },
   {
@@ -52,10 +39,23 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 8,
     "matched_keywords": [
+      "pirate",
       "rom",
-      "torrent",
       "piracy",
-      "pirate"
+      "torrent"
+    ]
+  },
+  {
+    "title": "Record Labels Tried to Walk Away From Grande Piracy Lawsuit, Now They Must Pay",
+    "link": "https://torrentfreak.com/google-appeals-belgian-pirate-dns-blocking-order-keeps-8-8-8-8-online/",
+    "description": "Google is appealing the Belgian court order that requires public DNS resolvers to block pirate football streaming sites. Unlike Cloudflare and Cisco, however, the company will keep its 8.8.8.8 resolver available in Belgium. Meanwhile, Cloudflare has delayed its own exit by a week, following discussi",
+    "date": "Wed, 16 Dec 2026 07:57:34 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 7,
+    "matched_keywords": [
+      "pirate",
+      "piracy",
+      "rom"
     ]
   },
   {
@@ -66,8 +66,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "pirate"
+      "pirate",
+      "piracy"
     ]
   },
   {
@@ -78,8 +78,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "pirate"
+      "pirate",
+      "piracy"
     ]
   },
   {
@@ -90,8 +90,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "crack",
-      "piracy"
+      "piracy",
+      "crack"
     ]
   },
   {
@@ -102,20 +102,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "dmca",
-      "pirate"
-    ]
-  },
-  {
-    "title": "Study: Growing IP Address Sharing Raises Collateral Damage Risks for Pirate Site Blocking",
-    "link": "https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/",
-    "description": "Two pirate streaming sites that the MPA flagged to the U.S. Government in October have gone dark. Hydra services 1Shows and StreamEX shut down days after ACE asked a California federal court to issue a DMCA subpoena that would require Cloudflare to identify their operators. The largest target, anime",
-    "date": "Sat, 28 Nov 2026 13:42:31 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 6,
-    "matched_keywords": [
-      "dmca",
-      "pirate"
+      "pirate",
+      "dmca"
     ]
   },
   {
@@ -131,14 +119,14 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records",
+    "title": "Google Appeals Belgian Pirate DNS Blocking Order, Keeps 8.8.8.8 Online",
     "link": "https://torrentfreak.com/",
     "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Tue, 15 Dec 2026 08:39:34 +0000",
+    "date": "Wed, 16 Dec 2026 15:01:17 +0000",
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "piracy",
+      "pirate",
       "copyright"
     ]
   },
@@ -150,8 +138,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
-      "pirate"
+      "pirate",
+      "rom"
     ]
   },
   {
@@ -162,8 +150,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "torrent",
-      "pirate"
+      "pirate",
+      "torrent"
     ]
   },
   {
@@ -174,8 +162,8 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "copyright",
-      "pirate"
+      "pirate",
+      "copyright"
     ]
   },
   {
@@ -186,7 +174,18 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 4,
     "matched_keywords": [
-      "rom",
+      "piracy",
+      "rom"
+    ]
+  },
+  {
+    "title": "Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records",
+    "link": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay/",
+    "description": "Internet provider Grande, now part of Astound Broadband, has turned the tables on the major record labels, which must now pay the ISP's appeal costs in their long-running piracy battle. The labels hoped to walk away quietly after the Supreme Court's Cox ruling gutted their case. The legal battle is ",
+    "date": "Tue, 15 Dec 2026 08:39:34 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 3,
+    "matched_keywords": [
       "piracy"
     ]
   },
@@ -235,10 +234,43 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Ubisoft appoints Roger Collum as General Manager of Creative House 4, completing leadership lineup for new structure",
+    "title": "Electronic Arts to become part of Savvy Entertainment",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Tue, 15 Dec 2026 17:00:30 +0000",
+    "date": "Wed, 16 Dec 2026 16:05:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "GameDiscoverCo: Witcher 4, Star Wars: KOTOR, and other existing brands experienced most impact from The Game Awards",
+    "link": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment",
+    "description": "Saudi Arabia's Public Investment Fund (PIF) has announced that Electronic Arts will be added to Savvy Entertainment's portfolio of companies, alongside the mobile firm Scopely and the esports-focused ESL FaceIt Group. Savvy Entertainment is the newly announced name for Savvy Games Group, a subsidiar",
+    "date": "Wed, 16 Dec 2026 14:40:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "\"We made a lot of mistakes over the years\" - Splitgate developer 1047 Games avoids closure after securing funding from original investors",
+    "link": "https://www.gamesindustry.biz/what-would-you-get-rid-of-in-2027-to-make-the-games-industry-a-better-place-year-in-review",
+    "description": "As 2026 draws to a close and we look ahead to what 2027 might bring, it's also worth reflecting on what we definitely don't want to bring along with us. Read more",
+    "date": "Wed, 16 Dec 2026 11:30:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Loot Box State of Play 2026: From mere disclosures to far stricter restrictions | Year in Review",
+    "link": "https://www.gamesindustry.biz/splitgate-developer-1047-games-avoids-closure-after-securing-funding-from-original-investors",
+    "description": "1047 Games revealed it avoided closure after it secured funding from original Splitgate investors. Read more",
+    "date": "Wed, 16 Dec 2026 10:57:50 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -290,17 +322,6 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-    "link": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/",
-    "description": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involved in the takedown s",
-    "date": "Wed, 21 Oct 2026 15:26:07 +0000",
-    "source": "KrebsOnSecurity",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "takedown"
-    ]
-  },
-  {
     "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
     "link": "https://torrentfreak.com/webtoon-asks-u-s-court-to-unmask-reddit-user-who-leaked-lookism-episodes/",
     "description": "WEBTOON has asked a U.S. federal court to order Reddit and Meta to help identify a Reddit user who leaked details from unreleased Lookism episodes. The company plans to sue in Korea and links the deleted Reddit account to a Facebook profile in Vietnam. Reddit has until January to respond but, by WEB",
@@ -313,37 +334,19 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
-    "link": "https://www.gamesindustry.biz/ubisoft-appoints-roger-collum-as-general-manager-of-creative-house-4-completing-leadership-lineup-for-new-structure",
-    "description": "Ubisoft has announced the appointment of Roger Collum as General Manager of Creative House 4, the business unit it created earlier this year to oversee Anno, Beyond Good & Evil, Might & Magic and Rayman. Read more",
-    "date": "Tue, 15 Dec 2026 14:07:20 +0000",
+    "title": "What would you get rid of in 2027 to make the games industry a better place? | Year in Review",
+    "link": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
+    "description": "The Witcher 4 saw the most impact at The Game Awards this year according to GameDiscoverCo data, in a lineup dominated by existing IPs with sequels, expansions, and DLC. Read more",
+    "date": "Wed, 16 Dec 2026 12:58:40 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure",
-    "link": "https://www.gamesindustry.biz/games-are-worth-fighting-for-lets-figure-out-the-path-forward-year-in-review",
-    "description": "For more than four years, Always Supporting the Games Community (ASGC), which I founded and lead alongside thousands of volunteers, has assisted 5,500 people in finding employment through its suite of 60+ always-free resources. Read more",
-    "date": "Tue, 15 Dec 2026 10:52:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Roblox implements pre-roll ads in free-to-play games for small number of mobile users",
-    "link": "https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure",
-    "description": "Power Rangers: Battle for the Grid and ChronoBlade developer nWay is closing after 15 years. Read more",
-    "date": "Tue, 15 Dec 2026 08:46:40 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "New games showcase Discovery Games Week to take place in February 2027",
-    "link": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-    "description": "Nintendo has introduced new content guidelines for the Nintendo eShop targeting low-quality, misleading, and copycat games. Read more",
-    "date": "Mon, 14 Dec 2026 17:00:00 +0000",
+    "title": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
+    "link": "https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review",
+    "description": "We return for another edition of the annual loot box state of play, explaining how different countries regulate randomised in-game purchases. This remains a hot topic globally, and we saw significant policy developments in key established markets like the United States and the European Union, as wel",
+    "date": "Wed, 16 Dec 2026 09:17:50 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []

@@ -15,7 +15,7 @@ const ARIA_DIFF = {
   "newly_inactive": 0,
   "new_critical": 0,
   "sev_escalated": 0,
-  "generated_at": "2026-12-16T02:09:30.310014Z"
+  "generated_at": "2026-12-16T16:59:20.131306Z"
 },
   alerts:  []
 };
