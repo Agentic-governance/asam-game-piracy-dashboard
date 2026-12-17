@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-16 16:59 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-17 12:47 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-16T16:59:25.820052",
+  fetched_at: "2026-12-17T12:47:10.431141",
   item_count: 30,
   items: [
   {
@@ -11,9 +11,9 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "rom",
-      "torrent",
       "pirate",
+      "torrent",
+      "rom",
       "piracy",
       "copyright"
     ]
@@ -27,8 +27,8 @@ const ARIA_NEWS = {
     "relevance_score": 9,
     "matched_keywords": [
       "pirate",
-      "dmca",
-      "piracy"
+      "piracy",
+      "dmca"
     ]
   },
   {
@@ -40,8 +40,8 @@ const ARIA_NEWS = {
     "relevance_score": 8,
     "matched_keywords": [
       "pirate",
-      "rom",
       "piracy",
+      "rom",
       "torrent"
     ]
   },
@@ -95,18 +95,6 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "1Shows and StreamEX Shut Down as ACE Seeks Their Operators&#8217; Identities",
-    "link": "https://torrentfreak.com/webtoon-wants-cloudflare-to-unmask-piracy-giant-comix-to-and-137-other-domains/",
-    "description": "WEBTOON Entertainment has obtained a DMCA subpoena that requires Cloudflare to identify the operators of 138 alleged pirate domains. The list includes Comix.to, which drew more than 300 million visits in October, according to Similarweb, as well as MangaFire, Mangago, and Asura Scans. WEBTOON also f",
-    "date": "Mon, 30 Nov 2026 08:57:01 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 6,
-    "matched_keywords": [
-      "pirate",
-      "dmca"
-    ]
-  },
-  {
     "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
     "link": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
     "description": "Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users. Read more",
@@ -116,18 +104,6 @@ const ARIA_NEWS = {
     "matched_keywords": [
       "rom",
       "crack"
-    ]
-  },
-  {
-    "title": "Google Appeals Belgian Pirate DNS Blocking Order, Keeps 8.8.8.8 Online",
-    "link": "https://torrentfreak.com/",
-    "description": "Breaking File-sharing, Copyright and Privacy News",
-    "date": "Wed, 16 Dec 2026 15:01:17 +0000",
-    "source": "TorrentFreak",
-    "relevance_score": 4,
-    "matched_keywords": [
-      "pirate",
-      "copyright"
     ]
   },
   {
@@ -176,6 +152,17 @@ const ARIA_NEWS = {
     "matched_keywords": [
       "piracy",
       "rom"
+    ]
+  },
+  {
+    "title": "Google Appeals Belgian Pirate DNS Blocking Order, Keeps 8.8.8.8 Online",
+    "link": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+    "description": "Anna's Archive has announced that it will likely shut down for good. The operators of the popular shadow library say they are locked out of their servers and most of their donations, due to what appears to be an enforcement action. Thus far, no rightsholder group or law enforcement agency has claime",
+    "date": "Wed, 16 Dec 2026 15:01:17 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "pirate"
     ]
   },
   {
@@ -234,9 +221,20 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Electronic Arts to become part of Savvy Entertainment",
+    "title": "The 11 biggest games industry stories of 2026 | Year in Review",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
+    "date": "Thu, 17 Dec 2026 11:54:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "Electronic Arts to become part of Savvy Entertainment",
+    "link": "https://www.gamesindustry.biz/saros-star-rahul-kohli-says-harassment-of-minorities-and-women-may-stop-him-taking-more-game-roles",
+    "description": "Saros star Rahul Kohli has said harassment from parts of the gaming community could stop him taking on further video game roles. Read more",
     "date": "Wed, 16 Dec 2026 16:05:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
@@ -289,39 +287,6 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "What lessons should the games industry take from GTA 6? | Year in Review",
-    "link": "https://www.gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year",
-    "description": "Coin Master developer Moon Active is reportedly laying off around 200 employees, roughly 10% of its workforce. Read more",
-    "date": "Mon, 14 Dec 2026 15:27:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
-    "title": "AI-powered game engine Immens announces \"initial investment\" and shows first trailer",
-    "link": "https://www.gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review",
-    "description": "Grand Theft Auto 6 had a seismic impact on the games industry this year, easily becoming the biggest entertainment launch of all time and receiving adulatory praise from reviewers. The GTA 6 marketing campaign was inescapable, and the game created a release-schedule black hole as competitors scurrie",
-    "date": "Mon, 14 Dec 2026 14:59:30 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
-    "title": "Esports organisation Fnatic bought out of administration in pre-pack deal backed by previous investors",
-    "link": "https://www.gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer",
-    "description": "AI-powered 3D game engine Immens, developed by a veteran team from Epic Games including the former lead evangelist for Unreal Engine, has debuted its first trailer, and announced an unspecified level of investment from \"game and tech partners.\" Read more",
-    "date": "Mon, 14 Dec 2026 11:38:40 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
     "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
     "link": "https://torrentfreak.com/webtoon-asks-u-s-court-to-unmask-reddit-user-who-leaked-lookism-episodes/",
     "description": "WEBTOON has asked a U.S. federal court to order Reddit and Meta to help identify a Reddit user who leaked details from unreleased Lookism episodes. The company plans to sue in Korea and links the deleted Reddit account to a Facebook profile in Vietnam. Reddit has until January to respond but, by WEB",
@@ -329,24 +294,51 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 2,
     "matched_keywords": [
-      "rom",
-      "torrent"
+      "torrent",
+      "rom"
     ]
   },
   {
-    "title": "What would you get rid of in 2027 to make the games industry a better place? | Year in Review",
-    "link": "https://www.gamesindustry.biz/gamediscoverco-witcher-4-star-wars-kotor-and-other-existing-brands-experienced-most-impact-from-the-game-awards",
-    "description": "The Witcher 4 saw the most impact at The Game Awards this year according to GameDiscoverCo data, in a lineup dominated by existing IPs with sequels, expansions, and DLC. Read more",
-    "date": "Wed, 16 Dec 2026 12:58:40 +0000",
+    "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
+    "link": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
+    "description": "GamesIndustry.biz looks back over an eventful 2026, which saw continued cutbacks at some of the world's biggest game companies, set against the blossoming of indie publishers and the rise of the Godot open-source engine. Read more",
+    "date": "Thu, 17 Dec 2026 11:21:50 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
   },
   {
-    "title": "GTA 6 receives eight nominations across six categories for New York Game Awards 2027",
-    "link": "https://www.gamesindustry.biz/loot-box-state-of-play-2026-from-mere-disclosures-to-far-stricter-restrictions-year-in-review",
-    "description": "We return for another edition of the annual loot box state of play, explaining how different countries regulate randomised in-game purchases. This remains a hot topic globally, and we saw significant policy developments in key established markets like the United States and the European Union, as wel",
-    "date": "Wed, 16 Dec 2026 09:17:50 +0000",
+    "title": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
+    "link": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
+    "description": "Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs. Read more",
+    "date": "Thu, 17 Dec 2026 09:41:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
+    "link": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
+    "description": "Pierre Hintze is stepping down as head of Halo Studios, with executive producer Damon Conn and director of operations Angela Hession appointed as co-heads. Read more",
+    "date": "Wed, 16 Dec 2026 20:48:20 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "Epic Games COO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
+    "link": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
+    "description": "The European Commission has adopted new state aid rules that explicitly cover games for the first time, allowing EU member states to fund game development without first notifying the Commission. Read more",
+    "date": "Wed, 16 Dec 2026 19:28:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "More than 160 Blackbird Interactive workers unionize with CWA Canada",
+    "link": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
+    "description": "Epic Games chief operating officer Daniel Vogel has said that \"none\" of the features in Grand Theft Auto 6 are \"out of reach of AI.\" Read more",
+    "date": "Wed, 16 Dec 2026 17:37:10 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
