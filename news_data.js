@@ -1,6 +1,6 @@
-// [LIVE DATA] Game piracy news — auto-fetched 2026-12-17 12:47 UTC
+// [LIVE DATA] Game piracy news — auto-fetched 2026-12-18 12:25 UTC
 const ARIA_NEWS = {
-  fetched_at: "2026-12-17T12:47:10.431141",
+  fetched_at: "2026-12-18T12:25:51.786769",
   item_count: 30,
   items: [
   {
@@ -11,11 +11,11 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 9,
     "matched_keywords": [
-      "pirate",
-      "torrent",
-      "rom",
       "piracy",
-      "copyright"
+      "pirate",
+      "copyright",
+      "torrent",
+      "rom"
     ]
   },
   {
@@ -27,8 +27,8 @@ const ARIA_NEWS = {
     "relevance_score": 9,
     "matched_keywords": [
       "pirate",
-      "piracy",
-      "dmca"
+      "dmca",
+      "piracy"
     ]
   },
   {
@@ -40,9 +40,9 @@ const ARIA_NEWS = {
     "relevance_score": 8,
     "matched_keywords": [
       "pirate",
-      "piracy",
+      "torrent",
       "rom",
-      "torrent"
+      "piracy"
     ]
   },
   {
@@ -54,8 +54,8 @@ const ARIA_NEWS = {
     "relevance_score": 7,
     "matched_keywords": [
       "pirate",
-      "piracy",
-      "rom"
+      "rom",
+      "piracy"
     ]
   },
   {
@@ -90,20 +90,20 @@ const ARIA_NEWS = {
     "source": "TorrentFreak",
     "relevance_score": 6,
     "matched_keywords": [
-      "piracy",
-      "crack"
+      "crack",
+      "piracy"
     ]
   },
   {
-    "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
-    "link": "https://www.gamesindustry.biz/roblox-implements-pre-roll-ads-in-free-to-play-games-for-small-number-of-mobile-users",
-    "description": "Roblox has begun introducing pre-roll ads in free-to-play games for a limited group of mobile users. Read more",
-    "date": "Mon, 14 Dec 2026 18:13:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 6,
+    "title": "Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release",
+    "link": "https://torrentfreak.com/",
+    "description": "Breaking File-sharing, Copyright and Privacy News",
+    "date": "Fri, 18 Dec 2026 08:04:55 +0000",
+    "source": "TorrentFreak",
+    "relevance_score": 4,
     "matched_keywords": [
-      "rom",
-      "crack"
+      "pirate",
+      "copyright"
     ]
   },
   {
@@ -143,15 +143,14 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "WEBTOON Wants Cloudflare to Unmask Piracy Giant Comix.to and 137 Other Domains",
-    "link": "https://torrentfreak.com/hianime-operators-jailed-for-up-to-10-years-mostly-for-laundering-ad-revenue/",
-    "description": "A Hanoi court has sentenced the four main operators of anime piracy giant HiAnime to between 7.5 and 10 years in prison. The verdict, handed down after a one-day trial, is much tougher than the suspended sentences two Fmovies operators received last year. Most of the prison time, however, comes from",
-    "date": "Tue, 01 Dec 2026 07:59:30 +0000",
+    "title": "Anna&#8217;s Archive Shuts Down Following Apparent Enforcement Action",
+    "link": "https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/",
+    "description": "The Delhi High Court has ordered a pirate site blockade to protect Avengers: Doomsday, Dune: Part Three and HBO's Harry Potter series, before any of them were released. The order targets 49 pirate site operations with more than 180 domain names, giving ISPs and domain registrars 36 hours to act once",
+    "date": "Wed, 16 Dec 2026 20:44:21 +0000",
     "source": "TorrentFreak",
-    "relevance_score": 4,
+    "relevance_score": 3,
     "matched_keywords": [
-      "piracy",
-      "rom"
+      "pirate"
     ]
   },
   {
@@ -221,10 +220,43 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "The 11 biggest games industry stories of 2026 | Year in Review",
+    "title": "Paradox Interactive reportedly makes generative AI \"a company direction, not a personal choice\" with new policy mandating its use",
     "link": "https://www.gamesindustry.biz/feed",
     "description": "This is a feed of the latest articles from GamesIndustry.biz.",
-    "date": "Thu, 17 Dec 2026 11:54:00 +0000",
+    "date": "Fri, 18 Dec 2026 11:22:30 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "The Game Awards 2026 attracts 205m global livestreams, up 20% from last year's figures",
+    "link": "https://www.gamesindustry.biz/paradox-interactive-reportedly-makes-generative-ai-a-company-direction-not-a-personal-choice-with-new-policy-mandating-its-use",
+    "description": "Paradox Interactive has reportedly made generative AI \"a company direction, not a personal choice\" with a new policy mandating its use among employees. Read more",
+    "date": "Fri, 18 Dec 2026 09:22:40 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "GTA 6 stole the most players from Minecraft",
+    "link": "https://www.gamesindustry.biz/the-game-awards-2026-attracts-205-million-global-livestreams-up-20-from-last-years-figures",
+    "description": "The Game Awards 2026 broke viewership records once again, attracting 205 milllion global livestreams representing an increase of 20% over last year. Read more",
+    "date": "Thu, 17 Dec 2026 17:51:10 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 3,
+    "matched_keywords": [
+      "rom"
+    ]
+  },
+  {
+    "title": "GTA 6 tops Newzoo's November console revenue and MAU charts after 12 days on sale",
+    "link": "https://www.gamesindustry.biz/gta-6-stole-the-most-players-from-minecraft",
+    "description": "The analytics firm Ampere Analysis has conducted a study of the games that players switched over from to play Grand Theft Auto 6 on its launch in November. Read more",
+    "date": "Thu, 17 Dec 2026 15:02:00 +0000",
     "source": "GamesIndustry",
     "relevance_score": 3,
     "matched_keywords": [
@@ -276,17 +308,6 @@ const ARIA_NEWS = {
     ]
   },
   {
-    "title": "Games are worth fighting for. Let's figure out the path forward | Year in Review",
-    "link": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
-    "description": "Roblox reached 138 million daily active users (DAUs) in 2026, representing a 102% increase over three years, according to a recent report from native Roblox studio Gamefam. Read more",
-    "date": "Tue, 15 Dec 2026 12:02:10 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 3,
-    "matched_keywords": [
-      "rom"
-    ]
-  },
-  {
     "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
     "link": "https://torrentfreak.com/webtoon-asks-u-s-court-to-unmask-reddit-user-who-leaked-lookism-episodes/",
     "description": "WEBTOON has asked a U.S. federal court to order Reddit and Meta to help identify a Reddit user who leaked details from unreleased Lookism episodes. The company plans to sue in Korea and links the deleted Reddit account to a Facebook profile in Vietnam. Reddit has until January to respond but, by WEB",
@@ -299,46 +320,28 @@ const ARIA_NEWS = {
     ]
   },
   {
+    "title": "GTA 6 and Ocarina of Time boost US video game spending 31% to $7.14bn in November 2026",
+    "link": "https://www.gamesindustry.biz/gta-6-tops-newzoos-november-console-revenue-and-mau-charts-after-12-days-on-sale",
+    "description": "Grand Theft Auto 6 topped Newzoo's console revenue and MAU charts for November after just 12 days on sale. Read more",
+    "date": "Thu, 17 Dec 2026 14:00:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
+    "title": "The 11 biggest games industry stories of 2026 | Year in Review",
+    "link": "https://www.gamesindustry.biz/gta-6-and-ocarina-of-time-boost-us-video-game-spending-31-to-714bn-in-november-2026",
+    "description": "Grand Theft Auto 6 and The Legend of Zelda: Ocarina of Time remake drove US video game spending, rising 31% to a November record of $7.14 billion. Read more",
+    "date": "Thu, 17 Dec 2026 11:54:00 +0000",
+    "source": "GamesIndustry",
+    "relevance_score": 2,
+    "matched_keywords": []
+  },
+  {
     "title": "GameMaker announces layoffs to provide a \"more sustainable future\" for its cross-platform engine",
     "link": "https://www.gamesindustry.biz/the-11-biggest-games-industry-stories-of-2026-year-in-review",
-    "description": "GamesIndustry.biz looks back over an eventful 2026, which saw continued cutbacks at some of the world's biggest game companies, set against the blossoming of indie publishers and the rise of the Godot open-source engine. Read more",
+    "description": "This week, GamesIndustry.biz is looking back over an eventful 2026, which saw continued cutbacks at some of the world's biggest game companies, set against the blossoming of indie publishers and the rise of the Godot open-source engine, crowned by the record-breaking release of GTA 6. Read more",
     "date": "Thu, 17 Dec 2026 11:21:50 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Halo Studios head Pierre Hintze departs, exec producer Damon Conn and director of operations Angela Hession appointed as co-heads",
-    "link": "https://www.gamesindustry.biz/gamemaker-announces-layoffs-to-provide-a-more-sustainable-future-for-its-cross-platform-engine",
-    "description": "Cross-platform game engine GameMaker has announced changes to its business model, resulting in an unspecified number of layoffs. Read more",
-    "date": "Thu, 17 Dec 2026 09:41:30 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "EU state aid rules now cover games, letting member states fund studios without Commission sign-off",
-    "link": "https://www.gamesindustry.biz/pierre-hintze-exits-halo-studios-exec-producer-damon-conn-and-director-of-operations-angela-hession-appointed-as-co-heads",
-    "description": "Pierre Hintze is stepping down as head of Halo Studios, with executive producer Damon Conn and director of operations Angela Hession appointed as co-heads. Read more",
-    "date": "Wed, 16 Dec 2026 20:48:20 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "Epic Games COO says Grand Theft Auto 6's features are not \"out of reach of AI\"",
-    "link": "https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off",
-    "description": "The European Commission has adopted new state aid rules that explicitly cover games for the first time, allowing EU member states to fund game development without first notifying the Commission. Read more",
-    "date": "Wed, 16 Dec 2026 19:28:00 +0000",
-    "source": "GamesIndustry",
-    "relevance_score": 2,
-    "matched_keywords": []
-  },
-  {
-    "title": "More than 160 Blackbird Interactive workers unionize with CWA Canada",
-    "link": "https://www.gamesindustry.biz/epic-games-cco-says-grand-theft-auto-6s-features-are-not-out-of-reach-of-ai",
-    "description": "Epic Games chief operating officer Daniel Vogel has said that \"none\" of the features in Grand Theft Auto 6 are \"out of reach of AI.\" Read more",
-    "date": "Wed, 16 Dec 2026 17:37:10 +0000",
     "source": "GamesIndustry",
     "relevance_score": 2,
     "matched_keywords": []
